@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.buildozer/
+bin/
+~$*
+~WRL*.tmp
+with_bbc_sky.txt
+deepl_key.txt
+*.jks
+*.keystore

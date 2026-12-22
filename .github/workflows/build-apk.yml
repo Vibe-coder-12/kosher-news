@@ -1,0 +1,146 @@
+# Builds the Android app (APK) on GitHub's servers whenever the code is uploaded,
+# or when "Run workflow" is pressed on the Actions page. Two APKs are made side by side:
+#   release apk-latest       the app (frum sources only)
+#   release test-apk-latest  a test version with BBC, Fox, NBC and CBS added
+#                            (its own name and package, so both can be installed)
+#
+# When a build fails, its log is also saved to the "build-log" branch of this repository, which git can download.
+name: Build APK
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['**.md', 'LICENSE', 'THIRD-PARTY-LICENCES.txt', 'tests/**', 'tools/**', '.github/workflows/probe.yml']   # notes and tests don't change the app
+  workflow_dispatch:
+
+permissions:
+  contents: write   # to save a failed build's log on the build-log branch, and the releases
+
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        variant: [main, bbc-sky]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Make the BBC and Sky test version
+        if: matrix.variant == 'bbc-sky'
+        run: |
+          echo "BBC and Sky added" > with_bbc_sky.txt
+          sed -i -e 's/^title = Kosher News$/title = Kosher News + BBC Sky/'                  -e 's/^package.name = koshernews$/package.name = koshernewsplus/' buildozer.spec
+          grep -E "^(title|package.name)" buildozer.spec
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Install the build tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y git zip unzip autoconf automake libtool pkg-config zlib1g-dev \
+            libncurses5-dev libncursesw5-dev libtinfo5 cmake libffi-dev libssl-dev build-essential
+          pip install --upgrade pip
+          pip install buildozer==1.5.0 cython==0.29.36
+
+      # The Android SDK/NDK and the compiled parts are kept between runs (even failed
+      # ones), so later builds are much quicker
+      - name: Reuse downloads from earlier builds
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            ~/.buildozer
+            .buildozer
+          key: buildozer-${{ matrix.variant }}-${{ hashFiles('buildozer.spec') }}-${{ github.run_id }}
+          restore-keys: |
+            buildozer-${{ matrix.variant }}-${{ hashFiles('buildozer.spec') }}-
+            buildozer-${{ matrix.variant }}-
+            buildozer-
+
+      # SIGNING_KEY (Settings > Secrets and variables > Actions) holds "password:key file in base64".
+      # The same key every time lets a new APK install over the last one
+      - name: Get the signing key
+        env:
+          SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
+        run: |
+          if [ -n "$SIGNING_KEY" ]; then
+            echo "::add-mask::${SIGNING_KEY%%:*}"
+            printf '%s' "${SIGNING_KEY#*:}" | tr -d ' \r\n' | base64 -d > "$RUNNER_TEMP/app.jks" || true
+            # Stop at once if another app's key was put in the secret
+            found=$(PW="${SIGNING_KEY%%:*}" keytool -list -keystore "$RUNNER_TEMP/app.jks" -storepass:env PW 2>/dev/null | grep PrivateKeyEntry | cut -d, -f1) || true
+            if [ "$found" != "koshernews" ]; then
+              echo "::error::Wrong SIGNING_KEY: expected the key 'koshernews', found '${found:-no readable key}'"
+              exit 1
+            fi
+            {
+              echo "P4A_RELEASE_KEYSTORE=$RUNNER_TEMP/app.jks"
+              echo "P4A_RELEASE_KEYSTORE_PASSWD=${SIGNING_KEY%%:*}"
+              echo "P4A_RELEASE_KEYALIAS=koshernews"
+              echo "P4A_RELEASE_KEYALIAS_PASSWD=${SIGNING_KEY%%:*}"
+            } >> "$GITHUB_ENV"
+          else
+            echo "::warning::No SIGNING_KEY secret: this APK has a debug key and is not released"
+          fi
+
+      - name: Build the APK
+        run: |
+          # A python-for-android helper folder restored from an earlier build breaks pip
+          # when it is made again ("cannot import name capture_logging"), so start it fresh
+          rm -rf .buildozer/android/platform/build-arm64-v8a/build/venv
+          mode=debug; [ -z "$P4A_RELEASE_KEYSTORE" ] || mode=release
+          yes | buildozer -v android $mode > build.log 2>&1 || { tail -n 150 build.log; exit 1; }
+          tail -n 20 build.log
+
+      - name: Keep the downloads for next time
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            ~/.buildozer
+            .buildozer
+          key: buildozer-${{ matrix.variant }}-${{ hashFiles('buildozer.spec') }}-${{ github.run_id }}
+
+      - name: Check the signature
+        if: env.P4A_RELEASE_KEYSTORE != ''
+        run: |
+          signer=$(find ~/.buildozer -name apksigner -type f | sort | tail -n 1)
+          "$signer" verify --print-certs bin/*.apk | tee signature.txt
+          grep -i 'SHA-256' signature.txt | head -n 1 | sed 's/^/::notice::/'
+
+      # On a release, not kept as an artifact: the account's artifact storage is small
+      - name: Put it on the release
+        if: github.ref == 'refs/heads/main' && env.P4A_RELEASE_KEYSTORE != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ matrix.variant == 'main' && 'apk-latest' || 'test-apk-latest' }}
+          APK: ${{ matrix.variant == 'main' && 'KosherNews.apk' || 'KosherNewsTest.apk' }}
+        run: |
+          cp bin/*.apk "$APK"
+          gh release delete "$TAG" -y --cleanup-tag || true
+          gh release create "$TAG" "$APK" LICENSE THIRD-PARTY-LICENCES.txt --title "${{ matrix.variant == 'main' && 'Latest APK' || 'Test version (BBC, Fox, NBC, CBS added): latest APK' }}" --target "${{ github.sha }}" --prerelease \
+            --notes "Built from ${{ github.ref_name }} at ${{ github.sha }} (run ${{ github.run_number }})."
+
+      - name: Save the log of a failed build on the build-log branch
+        if: failure() && hashFiles('build.log') != ''
+        run: |
+          [ -f build.log ] || echo "no build.log: the build step didn't run" > build.log
+          # Buildozer writes its settings in the log when it fails: take the key's password out
+          [ -z "$P4A_RELEASE_KEYSTORE_PASSWD" ] || sed -i "s/$P4A_RELEASE_KEYSTORE_PASSWD/***/g" build.log
+          tail -n 600 build.log > build-log-tail.txt
+          gzip -c build.log > build.log.gz
+          git config user.name "build bot"
+          git config user.email "build-bot@users.noreply.github.com"
+          git checkout --orphan build-log-${{ matrix.variant }}
+          git rm -rf --cached . > /dev/null
+          git add -f build-log-tail.txt build.log.gz
+          git commit -m "Log of failed build ${{ github.run_id }}"
+          git push -f origin build-log-${{ matrix.variant }}
