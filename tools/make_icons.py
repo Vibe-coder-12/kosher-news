@@ -1,47 +1,79 @@
-"""Draws the two app icons: python3 tools/make_icons.py (needs Pillow).
+"""Draws the app icons: python3 tools/make_icons.py (needs Pillow).
 
-The same newspaper on both, told apart by colour and emblem: a Magen David on blue for
-Kosher Jewish News (icon.png), a globe on orange for Kosher World News (icon_world.png).
+Both are a folded newspaper headed NEWS, told apart by colour and by what is printed on it:
+an alef on blue for Kosher Jewish News (icon.png), a globe on orange for Kosher World News
+(icon_world.png).
 """
-import math
 from pathlib import Path
 
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
+FONT = str(ROOT / "fonts" / "Heebo-Bold.ttf")
 S = 4   # drawn four times larger, then made smaller, for smooth edges
-WHITE, LINES = "#FFFFFF", "#B4BFCC"
+WHITE, FOLD, LINES = "#FFFFFF", "#C9D6E8", "#A9B5C4"
+BLUE, ORANGE = "#1A73E8", "#D9640F"
 
 
-def star(d, colour):
-    cx, cy, r = 256, 212, 80
-    for turn in (-90, 90):
-        points = [((cx + r * math.cos(math.radians(turn + a))) * S,
-                   (cy + r * math.sin(math.radians(turn + a))) * S) for a in (0, 120, 240)]
-        d.line(points + points[:2], fill=colour, width=17 * S, joint="curve")
+class Icon:
+    def __init__(self, colour):
+        self.colour = colour
+        self.image = Image.new("RGBA", (512 * S, 512 * S), (0, 0, 0, 0))
+        self.d = ImageDraw.Draw(self.image)
+        self.rect(20, 20, 492, 492, 70, colour)
+        self.rect(360, 158, 446, 424, 24, FOLD)    # the page folded behind
+        self.rect(66, 88, 398, 424, 24, WHITE)     # the front page
+
+    def rect(self, x1, y1, x2, y2, r, fill):
+        self.d.rounded_rectangle([v * S for v in (x1, y1, x2, y2)], r * S, fill=fill)
+
+    def text(self, words, box, fill):
+        """The words as large as fit in the box, in its middle."""
+        x1, y1, x2, y2 = (v * S for v in box)
+        size = 400 * S
+        while True:
+            font = ImageFont.truetype(FONT, size, layout_engine=ImageFont.Layout.BASIC)
+            l, t, r, b = self.d.textbbox((0, 0), words, font=font)
+            if r - l <= x2 - x1 and b - t <= y2 - y1:
+                break
+            size = int(size * 0.97)
+        self.d.text(((x1 + x2 - l - r) / 2, (y1 + y2 - t - b) / 2), words, font=font, fill=fill)
+
+    def masthead(self):
+        self.rect(90, 112, 374, 196, 12, self.colour)
+        self.text("NEWS", (108, 126, 356, 182), WHITE)
+
+    def columns(self, x1, x2, rows):
+        for y in rows:
+            self.rect(x1, y, x2, y + 20, 10, LINES)
+
+    def globe(self, cx, cy, r):
+        w = 12 * S
+        box = lambda rx: [(cx - rx) * S, (cy - r) * S, (cx + rx) * S, (cy + r) * S]
+        self.d.ellipse(box(r), outline=self.colour, width=w)
+        self.d.ellipse(box(r * 0.48), outline=self.colour, width=w)
+        self.d.line([(cx - r + 5) * S, cy * S, (cx + r - 5) * S, cy * S], fill=self.colour, width=w)
+
+    def save(self, path):
+        self.image.resize((512, 512), Image.LANCZOS).save(path)
 
 
-def globe(d, colour):
-    cx, cy, r, w = 256, 212, 82, 14 * S
-    box = lambda rx, ry: [(cx - rx) * S, (cy - ry) * S, (cx + rx) * S, (cy + ry) * S]
-    d.ellipse(box(r, r), outline=colour, width=w)
-    d.ellipse(box(38, r), outline=colour, width=w)
-    d.line([(cx - r + 6) * S, cy * S, (cx + r - 6) * S, cy * S], fill=colour, width=w)
-    for y, half in ((cy - 42, 66), (cy + 42, 66)):
-        d.line([(cx - half) * S, y * S, (cx + half) * S, y * S], fill=colour, width=w)
+def jewish_news():
+    icon = Icon(BLUE)
+    icon.masthead()
+    icon.text("א", (90, 226, 236, 396), BLUE)
+    icon.columns(262, 374, (226, 276, 326, 376))
+    return icon
 
 
-def icon(colour, emblem, name):
-    image = Image.new("RGBA", (512 * S, 512 * S), (0, 0, 0, 0))
-    d = ImageDraw.Draw(image)
-    rect = lambda x1, y1, x2, y2, r, fill: d.rounded_rectangle([v * S for v in (x1, y1, x2, y2)], r * S, fill=fill)
-    rect(20, 20, 492, 492, 70, colour)
-    rect(104, 88, 408, 424, 28, WHITE)
-    emblem(d, colour)
-    rect(144, 326, 368, 346, 10, LINES)
-    rect(144, 366, 300, 386, 10, LINES)
-    image.resize((512, 512), Image.LANCZOS).save(ROOT / name)
+def world_news():
+    icon = Icon(ORANGE)
+    icon.masthead()
+    icon.globe(164, 311, 76)
+    icon.columns(262, 374, (226, 276, 326, 376))
+    return icon
 
 
-icon("#1A73E8", star, "icon.png")
-icon("#E0701A", globe, "icon_world.png")
+if __name__ == "__main__":
+    jewish_news().save(ROOT / "icon.png")
+    world_news().save(ROOT / "icon_world.png")
