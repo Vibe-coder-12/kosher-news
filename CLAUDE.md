@@ -24,7 +24,7 @@ Don't add a way to open a story's web page.
 ```powershell
 python main.py                     # try the app on a PC in a phone-sized window (360x680)
 python preview_small_phone.py      # the same at the size of a small 3.5-inch phone
-python tests/test_app.py           # ~885 checks, a few seconds; run after every change
+python tests/test_app.py           # ~900 checks, a few seconds; run after every change
 ```
 
 The tests use a temporary data folder and fake downloads. They cover the filter (every listed word blocks itself; words that only look alike pass), reading feeds, partial and total download failures, the saved copy, the settings, and the screens at 320×403 up to 412×870.
@@ -57,7 +57,7 @@ The tests use a temporary data folder and fake downloads. They cover the filter 
 
 ## Kosher World News
 
-The second version, with BBC, Fox, NBC and CBS added. `EXTRA_SOURCES` in `news_core.py` holds them; they are added only when `with_world_sites.txt` sits next to `news_core.py` (git ignores it; the GitHub build creates it). Its package is `koshernewsplus` and the Jewish version's is `koshernews`: never change them, or updates stop installing over the apps people have. Both can be installed together. If a page doesn't match its article marker, the summary shows. A marker starting with "<" means the first element with that tag. The source buttons scroll sideways when they don't all fit.
+The second version, with BBC, Fox, NBC and CBS added. `EXTRA_SOURCES` in `news_core.py` holds them; they are added only when `with_world_sites.txt` sits next to `news_core.py` (git ignores it; the GitHub build creates it). Its package is `koshernewsplus` and the Jewish version's is `koshernews`: never change them, or updates stop installing over the apps people have. Both can be installed together. If a page doesn't match its article marker, the summary shows. A marker starting with "<" means the first element with that tag.
 
 ## American sites (Kosher World News only)
 
