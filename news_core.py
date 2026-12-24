@@ -769,9 +769,23 @@ def _deepl(paragraphs, key):
 TRANSLATE_CHUNK = 3500   # characters sent at a time
 
 
+TRANSLATE_RETRY = 2      # seconds before the one more try when Google refuses
+
+
+class TranslatorBusy(Exception):
+    """Google refused for now (it limits how much its free address is used)."""
+
+
 def _translate_chunk(text):
-    response = _session.post(TRANSLATE_URL, params={"client": "gtx", "sl": "iw", "tl": "en", "dt": "t"},
-                             data={"q": text}, timeout=(6, 20))
+    for attempt in range(2):
+        response = _session.post(TRANSLATE_URL, params={"client": "gtx", "sl": "iw", "tl": "en", "dt": "t"},
+                                 data={"q": text}, timeout=(6, 20), allow_redirects=False)
+        # A refusal is "429", or a redirect to Google's "are you a robot" page
+        if response.status_code != 429 and not 300 <= response.status_code < 400:
+            break
+        if attempt:
+            raise TranslatorBusy(f"Google refused ({response.status_code})")
+        time.sleep(TRANSLATE_RETRY)
     response.raise_for_status()
     data = json.loads(response.content.decode("utf-8"))
     return "".join(part[0] for part in data[0] if part and part[0])

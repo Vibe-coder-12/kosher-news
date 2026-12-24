@@ -623,6 +623,9 @@ class KosherNewsApp(App):
             try:
                 english = core.translate_story(story)
                 result = english if english else "blocked"
+            except core.TranslatorBusy as e:
+                logging.warning(f"Translation refused: {e}")
+                result = "busy"
             except Exception as e:
                 logging.warning(f"Translation failed: {e}")
                 result = None
@@ -634,13 +637,17 @@ class KosherNewsApp(App):
         if story is not self.story or self.sm.current != "story":
             self.translate_button.text = "English"
             return
-        if result is None or result == "blocked":
+        if result in (None, "busy", "blocked"):
             self.translate_button.text = "English"
-            note = ("No translation right now. Check the connection and try again." if result is None
-                    else "The translation can't be shown: it didn't pass the filter.")
-            self.story_note.text = note
-            if not self.story_note.parent:
-                self.story_box.add_widget(self.story_note)
+            self.story_note.text = {
+                None: "No translation right now. Check the connection and try again.",
+                "busy": "Google Translate is refusing requests right now. Try again later.",
+                "blocked": "The translation can't be shown: it didn't pass the filter."}[result]
+            # Right under the headline: at the end of a long article nobody sees it
+            if self.story_note.parent:
+                self.story_box.remove_widget(self.story_note)
+            self.story_box.add_widget(self.story_note, index=len(self.story_paragraphs))
+            self.story_scroll.scroll_y = 1
             return
         self.translations[story["id"]] = result
         self.show_english(story, result)

@@ -74,7 +74,7 @@ KOSHER_TITLES = ["Gedolim meet on coalition talks!", "New Yeshiva Building Opens
                  "הממשלה החדשה הושבעה בכנסת", "Menorah Lighting Tonight", "Rabbi Kaplan's Shiur"]
 
 class FakeResponse:
-    def __init__(self, content): self.content = content; self.encoding = "utf-8"
+    def __init__(self, content): self.content = content; self.encoding = "utf-8"; self.status_code = 200
     def raise_for_status(self): pass
 
 # Article pages: the article sits in the site's marker element, with site furniture
@@ -113,11 +113,16 @@ def fake_get(url, timeout=None):
 core._session.get = fake_get
 
 translate_calls = []
-translate_mode = ["ok"]   # "ok", "blocked" or "fail"
-def fake_post(url, params=None, data=None, timeout=None):
+translate_mode = ["ok"]   # "ok", "blocked", "fail" or "busy"
+core.TRANSLATE_RETRY = 0
+def fake_post(url, params=None, data=None, timeout=None, allow_redirects=True):
     translate_calls.append(data["q"])
     if translate_mode[0] == "fail":
         raise ConnectionError("no connection")
+    if translate_mode[0] == "busy":
+        reply = FakeResponse(b"<html>sorry</html>")
+        reply.status_code = 302
+        return reply
     lines = data["q"].split("\n")
     english = ["The new government was sworn in" if i == 0 else
                ("A movie was shown" if translate_mode[0] == "blocked" else f"English paragraph {i}")
@@ -403,6 +408,16 @@ translate_mode[0] = "fail"
 app.toggle_translation()
 wait_for(lambda: not app.translate_button.disabled, 5); pump(0.1)
 check(S, not app.showing_english and "No translation" in app.story_note.text, "failed translation note")
+def note_place():
+    order = app.story_box.children[::-1]
+    return order.index(app.story_note) - order.index(app.story_title)
+check(S, note_place() == 1, "failed translation note is right under the headline")
+translate_mode[0] = "busy"
+n = len(translate_calls)
+app.toggle_translation()
+wait_for(lambda: not app.translate_button.disabled, 5); pump(0.1)
+check(S, not app.showing_english and "refusing" in app.story_note.text and note_place() == 1, "Google refusing: its own note")
+check(S, len(translate_calls) == n + 2, "a refusal is tried once more only")
 translate_mode[0] = "ok"
 app.close_story()
 cards[0].dispatch("on_release"); pump()
