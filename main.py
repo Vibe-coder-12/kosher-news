@@ -1,8 +1,8 @@
 """Kosher News: the screens (Kivy). Buildozer needs this file to be called main.py.
 
 Two screens:
-- the headline list, with a row of source buttons and a ↻ button;
-- one story: its headline and summary. There are no links, pictures or web pages
+- the headline list, with tabs, a Sites button and a ↻ button;
+- one story: its headline and text. There are no links, pictures or web pages
   anywhere in the app, so nothing outside the filtered text can be opened.
 
 Everything else (sources, the word filter, downloads, the saved copy) is in news_core.py.
@@ -15,7 +15,7 @@ from datetime import datetime, timezone
 from logging.handlers import RotatingFileHandler
 
 from kivy.config import Config
-from kivy.utils import platform
+from kivy.utils import escape_markup, get_hex_from_color, platform
 
 if platform not in ("android", "ios"):
     # On a computer: a phone-sized window (PREVIEW_SIZE=WIDTHxHEIGHT for another phone)
@@ -32,13 +32,12 @@ from kivy.base import ExceptionHandler, ExceptionManager
 from kivy.clock import Clock
 from kivy.core.text import LabelBase
 from kivy.core.window import Window
-from kivy.graphics import Color, RoundedRectangle, Rectangle
+from kivy.graphics import Color, Line, RoundedRectangle, Rectangle
 from kivy.metrics import dp, sp
 from kivy.core.text import Label as CoreLabel
 from kivy.properties import NumericProperty, StringProperty
 from kivy.uix.behaviors import ButtonBehavior
 from kivy.uix.boxlayout import BoxLayout
-from kivy.uix.button import Button
 from kivy.uix.label import Label
 from kivy.uix.screenmanager import NoTransition, Screen, ScreenManager
 from kivy.uix.scrollview import ScrollView
@@ -52,20 +51,20 @@ LabelBase.register("Heebo", os.path.join(HERE, "fonts", "Heebo-Regular.ttf"),
 LabelBase.register("HeeboMedium", os.path.join(HERE, "fonts", "Heebo-Medium.ttf"))
 SYMBOLS = os.path.join(os.path.dirname(kivy.__file__), "data", "fonts", "DejaVuSans.ttf")   # ↻ ‹
 
-THEME = {
-    "bg": (0.941, 0.949, 0.961, 1),       # #F0F2F5
-    "card": (1, 1, 1, 1),
-    "card_down": (0.894, 0.910, 0.937, 1),
-    "text": (0.110, 0.118, 0.129, 1),     # #1C1E21
-    "grey": (0.396, 0.404, 0.420, 1),     # #65676B
-    "accent": (0.102, 0.451, 0.910, 1),   # #1A73E8
-    "chip": (0.894, 0.910, 0.937, 1),
-    "bar": (1, 1, 1, 1),
-    "line": (0.867, 0.875, 0.894, 1),     # #DDDFE4
-    # each kind of site has its own colour (the stripe on its headlines)
-    "jewish": (0.102, 0.451, 0.910, 1),   # blue
-    "israel": (0.000, 0.580, 0.545, 1),   # teal
-    "world": (0.851, 0.447, 0.098, 1),    # orange
+THEME = {   # the same dark look as Kosher Radio and Kosher Music
+    "bg": (0.071, 0.102, 0.149, 1),       # #121A26
+    "card": (0.122, 0.169, 0.239, 1),     # #1F2B3D
+    "card_down": (0.180, 0.243, 0.337, 1),
+    "text": (1, 1, 1, 1),
+    "read": (0.902, 0.922, 0.949, 1),     # #E6EBF2: article text, softer than white
+    "grey": (0.659, 0.706, 0.769, 1),     # #A8B4C4
+    "accent": (0.239, 0.545, 0.992, 1),   # #3D8BFD
+    "on_accent": (1, 1, 1, 1),
+    "off": (0.227, 0.278, 0.357, 1),      # a switch that is off
+    # each kind of site has its own colour (the site's name on its headlines)
+    "jewish": (0.424, 0.663, 1.000, 1),   # blue
+    "israel": (0.298, 0.812, 0.757, 1),   # teal
+    "world": (1.000, 0.690, 0.376, 1),    # orange
 }
 REFRESH_EVERY = 15 * 60   # seconds: news older than this is downloaded again
 LIST_PAGE = 40   # headlines drawn at a time (a slow phone takes long to draw hundreds)
@@ -104,6 +103,35 @@ class Background(Widget):
         def follow(*_):
             widget._bg.pos, widget._bg.size = widget.pos, widget.size
         widget.bind(pos=follow, size=follow)
+
+
+class Selectable:
+    """Something the keypad can select: it gets a blue outline."""
+    def add_outline(self, radius):
+        with self.canvas.after:
+            self._outline_colour = Color(0, 0, 0, 0)
+            self._outline = Line(width=dp(1.5))
+        def follow(*_):
+            self._outline.rounded_rectangle = (self.x + dp(1), self.y + dp(1),
+                                               self.width - dp(2), self.height - dp(2), radius)
+        self.bind(pos=follow, size=follow)
+
+    def select(self, chosen):
+        self._outline_colour.rgba = THEME["accent"] if chosen else (0, 0, 0, 0)
+
+
+class PillButton(Selectable, ButtonBehavior, Label):
+    """A rounded button, as tall as its text needs, with its colour changing while pressed."""
+    def __init__(self, colour="card", **kw):
+        kw.setdefault("font_name", "HeeboMedium")
+        kw.setdefault("color", THEME["text"])
+        super().__init__(**kw)
+        self.colour = colour
+        Background.paint(self, THEME[colour], dp(10))
+        self.add_outline(dp(10))
+
+    def on_state(self, _, state):
+        self._bg_colour.rgba = THEME["card_down" if state == "down" else self.colour]
 
 
 class WrapLabel(Label):
@@ -167,31 +195,32 @@ class BidiLabel(WrapLabel):
         self.text = "\n".join(core.visual_line(line) for line in lines)
 
 
-class StoryCard(ButtonBehavior, BoxLayout):
-    """One headline in the list: the headline, then source and time in grey."""
+def meta_markup(story):
+    """The site's name in the colour of its kind, then how long ago."""
+    when = core.when_text(story.get("published"))
+    colour = get_hex_from_color(THEME[core.SOURCE_CATEGORY.get(story["source"], "jewish")])
+    return f"[color={colour}]{escape_markup(story['source'])}[/color]" + (f"  ·  {when}" if when else "")
+
+
+class StoryCard(Selectable, ButtonBehavior, BoxLayout):
+    """One headline in the list: the site and time in small letters, then the headline."""
     def __init__(self, app, story, **kw):
         super().__init__(orientation="vertical", size_hint_y=None,
-                         padding=(app.pad + dp(4), app.pad * 0.8, app.pad, app.pad * 0.8), spacing=dp(3), **kw)
+                         padding=(app.pad * 1.2, app.pad * 0.9), spacing=dp(4), **kw)
         self.app, self.story = app, story
-        Background.paint(self, THEME["card"], dp(8))
-        # A coloured stripe on the left shows what kind of site the story is from
-        with self.canvas.before:
-            Color(*THEME[core.SOURCE_CATEGORY.get(story["source"], "jewish")])
-            stripe = RoundedRectangle(radius=[dp(8), 0, 0, dp(8)])
-        def follow(*_):
-            stripe.pos, stripe.size = self.pos, (dp(4), self.height)
-        self.bind(pos=follow, size=follow)
+        Background.paint(self, THEME["card"], dp(10))
+        self.add_outline(dp(10))
+        # The colour of the site's name shows what kind of site it is
+        self.meta = WrapLabel(text=self.meta_text(), font_size=app.fs_small, markup=True, color=THEME["grey"])
         self.headline = BidiLabel(text=story["title"], font_name="HeeboMedium", font_size=app.fs_headline)
-        self.meta = WrapLabel(text=self.meta_text(), font_size=app.fs_small, color=THEME["grey"])
-        self.add_widget(self.headline)
         self.add_widget(self.meta)
+        self.add_widget(self.headline)
         for part in (self.headline, self.meta):
             part.bind(height=self._fit)
         self._fit()
 
     def meta_text(self):
-        when = core.when_text(self.story.get("published"))
-        return self.story["source"] + (f"  ·  {when}" if when else "")
+        return meta_markup(self.story)
 
     def _fit(self, *_):
         self.height = self.headline.height + self.meta.height + self.spacing + self.padding[1] + self.padding[3]
@@ -204,40 +233,36 @@ class StoryCard(ButtonBehavior, BoxLayout):
 
 
 class Tab(ButtonBehavior, Label):
-    """A tab above the list (All, Jewish, Israel, World). The chosen one is blue and
-    underlined."""
+    """A tab above the list (All, Jewish, Israel, World). The chosen one is a blue pill."""
     def __init__(self, app, key, label, **kw):
         super().__init__(text=label, font_name="HeeboMedium", font_size=app.fs_small, **kw)
         self.app, self.key = app, key
         app.bind(fs_small=self.setter("font_size"))
-        with self.canvas.after:
-            self._line_colour = Color(0, 0, 0, 0)
-            self._line = Rectangle()
-        def follow(*_):
-            self._line.pos, self._line.size = (self.x + dp(8), self.y), (self.width - dp(16), dp(3))
-        self.bind(pos=follow, size=follow)
+        Background.paint(self, (0, 0, 0, 0), dp(16))
         self.show(False)
 
     def show(self, chosen):
-        self.color = THEME["accent"] if chosen else THEME["grey"]
-        self._line_colour.rgba = THEME["accent"] if chosen else (0, 0, 0, 0)
+        self.color = THEME["on_accent"] if chosen else THEME["grey"]
+        self._bg_colour.rgba = THEME["accent"] if chosen else (0, 0, 0, 0)
 
     def on_release(self):
         self.app.choose_view(self.key)
 
 
-class SiteRow(ButtonBehavior, BoxLayout):
+class SiteRow(Selectable, ButtonBehavior, BoxLayout):
     """One site on the Sites screen: its name and whether it is on. Tap to switch."""
     def __init__(self, app, name, **kw):
-        super().__init__(size_hint_y=None, height=app.chip_h * 1.5, padding=(app.pad, 0), **kw)
+        super().__init__(size_hint_y=None, height=app.chip_h * 1.5,
+                         padding=(app.pad * 1.2, app.chip_h * 0.3, app.pad, app.chip_h * 0.3), **kw)
         self.app, self.name = app, name
-        Background.paint(self, THEME["card"], dp(8))
+        Background.paint(self, THEME["card"], dp(10))
+        self.add_outline(dp(10))
         self.label = Label(text=name, font_name="HeeboMedium", font_size=app.fs_headline,
                            color=THEME["text"], halign="left", valign="middle")
         self.label.bind(size=lambda w, sz: setattr(w, "text_size", sz))
-        self.state_label = Label(font_name=SYMBOLS, font_size=app.fs_headline, size_hint_x=None,
-                                 width=dp(56), halign="right", valign="middle")
-        self.state_label.bind(size=lambda w, sz: setattr(w, "text_size", sz))
+        self.state_label = Label(font_name="HeeboMedium", font_size=app.fs_small, size_hint_x=None,
+                                 width=dp(52), color=THEME["on_accent"])
+        Background.paint(self.state_label, THEME["accent"], dp(12))
         self.add_widget(self.label)
         self.add_widget(self.state_label)
         self.show()
@@ -247,8 +272,8 @@ class SiteRow(ButtonBehavior, BoxLayout):
         return self.name not in self.app.off
 
     def show(self):
-        self.state_label.text = "✓ On" if self.on else "Off"
-        self.state_label.color = THEME["accent"] if self.on else THEME["grey"]
+        self.state_label.text = "On" if self.on else "Off"
+        self.state_label._bg_colour.rgba = THEME["accent" if self.on else "off"]
         self.label.color = THEME["text"] if self.on else THEME["grey"]
 
     def on_state(self, _, state):
@@ -256,6 +281,13 @@ class SiteRow(ButtonBehavior, BoxLayout):
 
     def on_release(self):
         self.app.toggle_site(self.name)
+
+
+# The keypad, as in Kosher Radio: arrows and OK, or the numbers
+KEYS = {273: "up", 274: "down", 276: "left", 275: "right", 13: "ok", 271: "ok",
+        **{base + n: action for base in (48, 256)   # the number keys, and a number pad's
+           for n, action in {2: "up", 8: "down", 1: "left", 3: "right", 5: "ok",
+                             0: "refresh", 7: "sites"}.items()}}
 
 
 # ── The app ──────────────────────────────────────────────────────────────────
@@ -304,6 +336,7 @@ class KosherNewsApp(App):
         self.cards = {}            # story id -> its StoryCard, reused when the list changes
         self.list_limit = LIST_PAGE
         self.refetch = False       # download again when the running one ends (sites changed)
+        self.selected = {"list": None, "sites": None}   # what the keypad has selected (story id, site)
 
         self.sm = ScreenManager(transition=NoTransition())
         self.sm.add_widget(self.build_list_screen())
@@ -320,47 +353,55 @@ class KosherNewsApp(App):
         Clock.schedule_interval(self.auto_refresh, 60)
         return self.sm
 
+    def make_bar(self, left=None):
+        """The row at the top of each screen."""
+        bar = BoxLayout(size_hint_y=None, height=self.bar_h, spacing=dp(6),
+                        padding=(self.pad if left is None else left, dp(6), self.pad, dp(6)))
+        self.bind(bar_h=bar.setter("height"))
+        return bar
+
+    def make_back_button(self, action):
+        back = PillButton(text="‹  Back", font_name=SYMBOLS, font_size=self.fs_small,
+                          size_hint_x=None, width=dp(80))
+        back.bind(on_release=lambda *_: action())
+        self.bind(fs_small=back.setter("font_size"))
+        return back
+
     # ── List screen ──
     def build_list_screen(self):
         screen = Screen(name="list")
         page = BoxLayout(orientation="vertical")
 
         # Top bar: the name, then Sites and ↻
-        bar = BoxLayout(size_hint_y=None, height=self.bar_h, padding=(self.pad, 0, 0, 0))
-        self.bind(bar_h=bar.setter("height"))
-        Background.paint(bar, THEME["bar"])
-        self.title_label = Label(text="Kosher World News" if core.WITH_WORLD_SITES else "Kosher Jewish News", font_name="Heebo", bold=True,
+        bar = self.make_bar(left=self.pad * 1.6)
+        self.title_label = Label(text=self.title, font_name="Heebo", bold=True,
                                  font_size=self.fs_title, color=THEME["text"],
                                  halign="left", valign="middle")
         self.title_label.bind(size=lambda w, s: setattr(w, "text_size", s))
         self.bind(fs_title=self.title_label.setter("font_size"))
-        self.sites_button = Button(text="Sites", font_name="HeeboMedium", font_size=self.fs_small,
-                                   size_hint=(None, 1), width=dp(64), color=THEME["accent"],
-                                   background_normal="", background_down="",
-                                   background_color=(0, 0, 0, 0))
+        self.sites_button = PillButton(text="Sites", font_size=self.fs_small, size_hint_x=None, width=dp(60))
         self.sites_button.bind(on_release=lambda *_: self.open_sites())
         self.bind(fs_small=self.sites_button.setter("font_size"))
-        self.refresh_button = Button(text="↻", font_name=SYMBOLS, font_size=self.fs_title * 1.2,
-                                     size_hint=(None, 1), width=self.bar_h, color=THEME["accent"],
-                                     background_normal="", background_down="",
-                                     background_color=(0, 0, 0, 0))
+        self.refresh_button = PillButton(text="↻", font_name=SYMBOLS, font_size=self.fs_title,
+                                         size_hint_x=None, width=dp(44), color=THEME["accent"])
         self.refresh_button.bind(on_release=lambda *_: self.refresh(by_hand=True))
-        self.bind(bar_h=self.refresh_button.setter("width"))
+        self.bind(fs_title=self.refresh_button.setter("font_size"))
         bar.add_widget(self.title_label)
         bar.add_widget(self.sites_button)
         bar.add_widget(self.refresh_button)
         page.add_widget(bar)
 
         # Tabs: All, then each kind of site that has a site switched on
-        self.tab_row = BoxLayout(size_hint_y=None, height=self.chip_h * 1.2)
-        self.bind(chip_h=lambda *_: setattr(self.tab_row, "height", self.chip_h * 1.2))
-        Background.paint(self.tab_row, THEME["bar"])
-        page.add_widget(self.tab_row)
-        page.add_widget(Widget(size_hint_y=None, height=dp(1)))
+        self.tab_holder = BoxLayout(size_hint_y=None, padding=(self.pad, 0))
+        self.tab_row = BoxLayout(padding=dp(3))
+        Background.paint(self.tab_row, THEME["card"], dp(18))
+        self.tab_holder.add_widget(self.tab_row)
+        self.bind(chip_h=lambda *_: self.size_tabs())
+        page.add_widget(self.tab_holder)
         self.make_tabs()
 
         self.status = WrapLabel(text="", font_size=self.fs_small, color=THEME["grey"],
-                                padding=(self.pad, dp(4)))
+                                padding=(self.pad * 1.6, dp(5)))
         page.add_widget(self.status)
 
         self.scroll = ScrollView(do_scroll_x=False, bar_width=dp(3))
@@ -389,6 +430,14 @@ class KosherNewsApp(App):
             self.tabs[key] = tab
             self.tab_row.add_widget(tab)
         self.tabs[self.view].show(True)
+        self.size_tabs()
+
+    def size_tabs(self):
+        """With only All to choose there is nothing to show."""
+        one = len(self.tabs) < 2
+        self.tab_holder.height = 0 if one else self.chip_h * 1.15
+        self.tab_holder.opacity = 0 if one else 1
+        self.tab_holder.disabled = one
 
     def enabled_sites(self):
         return [n for n in core.SOURCE_NAMES if n not in self.off]
@@ -414,10 +463,9 @@ class KosherNewsApp(App):
                 card.meta.text = card.meta_text()
             self.list_box.add_widget(card)
         if len(stories) > self.list_limit:
-            more = Button(text=f"More stories ({len(stories) - self.list_limit})", font_name="HeeboMedium",
-                          font_size=self.fs_small, size_hint_y=None, height=self.chip_h * 1.3,
-                          color=THEME["accent"], background_normal="", background_down="",
-                          background_color=THEME["card"])
+            more = PillButton(text=f"More stories ({len(stories) - self.list_limit})",
+                              font_size=self.fs_small, size_hint_y=None, height=self.chip_h * 1.3,
+                              color=THEME["accent"])
             more.bind(on_release=lambda *_: self.show_more())
             self.list_box.add_widget(more)
         if not stories and self.stories:
@@ -425,8 +473,11 @@ class KosherNewsApp(App):
                                                font_size=self.fs_body, color=THEME["grey"]))
         if to_top:
             self.scroll.scroll_y = 1
+        self.show_selection()
 
     def show_more(self):
+        if self.selected["list"] == "more":   # the keypad carries on at the first new headline
+            self.selected["list"] = self.visible_stories()[self.list_limit]["id"]
         self.list_limit += LIST_PAGE
         scroll = self.scroll.scroll_y
         self.show_list()
@@ -447,14 +498,8 @@ class KosherNewsApp(App):
     def build_sites_screen(self):
         screen = Screen(name="sites")
         page = BoxLayout(orientation="vertical")
-        bar = BoxLayout(size_hint_y=None, height=self.bar_h, padding=(dp(2), 0))
-        self.bind(bar_h=bar.setter("height"))
-        Background.paint(bar, THEME["bar"])
-        back = Button(text="‹  Back", font_name=SYMBOLS, font_size=self.fs_headline,
-                      size_hint=(None, 1), width=dp(96), color=THEME["accent"],
-                      background_normal="", background_down="", background_color=(0, 0, 0, 0))
-        back.bind(on_release=lambda *_: self.close_sites())
-        self.bind(fs_headline=back.setter("font_size"))
+        bar = self.make_bar()
+        back = self.make_back_button(self.close_sites)
         title = Label(text="Sites", font_name="Heebo", bold=True, font_size=self.fs_title,
                       color=THEME["text"], halign="left", valign="middle")
         title.bind(size=lambda w, sz: setattr(w, "text_size", sz))
@@ -463,7 +508,7 @@ class KosherNewsApp(App):
         bar.add_widget(title)
         page.add_widget(bar)
 
-        scroll = ScrollView(do_scroll_x=False, bar_width=dp(3))
+        scroll = self.site_scroll = ScrollView(do_scroll_x=False, bar_width=dp(3))
         box = BoxLayout(orientation="vertical", size_hint_y=None, spacing=dp(6),
                         padding=(self.pad, self.pad))
         box.bind(minimum_height=box.setter("height"))
@@ -481,6 +526,9 @@ class KosherNewsApp(App):
                 box.add_widget(row)
         self.sites_note = WrapLabel(text="", font_size=self.fs_small, color=THEME["grey"])
         box.add_widget(self.sites_note)
+        box.add_widget(WrapLabel(text="Keypad: up/down or 2/8 move, OK or 5 opens (in a Hebrew story: English), "
+                                      "1/3 change tab, 0 gets new news, 7 sites.",
+                                 font_size=self.fs_small, color=THEME["grey"]))
         scroll.add_widget(box)
         page.add_widget(scroll)
         screen.add_widget(page)
@@ -492,6 +540,7 @@ class KosherNewsApp(App):
         for row in self.site_rows.values():
             row.show()
         self.sm.current = "sites"
+        self.show_selection()
 
     def toggle_site(self, name):
         if name in self.off:
@@ -527,21 +576,14 @@ class KosherNewsApp(App):
     def build_story_screen(self):
         screen = Screen(name="story")
         page = BoxLayout(orientation="vertical")
-        bar = BoxLayout(size_hint_y=None, height=self.bar_h, padding=(dp(2), 0))
-        self.bind(bar_h=bar.setter("height"))
-        Background.paint(bar, THEME["bar"])
-        back = Button(text="‹  Back", font_name=SYMBOLS, font_size=self.fs_headline,
-                      size_hint=(None, 1), width=dp(96), color=THEME["accent"],
-                      background_normal="", background_down="", background_color=(0, 0, 0, 0))
-        back.bind(on_release=lambda *_: self.close_story())
-        self.bind(fs_headline=back.setter("font_size"))
+        bar = self.make_bar()
+        back = self.make_back_button(self.close_story)
         bar.add_widget(back)
         bar.add_widget(Widget())
         # Hebrew stories only: shows the story in English (and back)
-        self.translate_button = Button(text="English", font_name="HeeboMedium", font_size=self.fs_small,
-                                       size_hint=(None, 1), width=dp(84), color=THEME["accent"],
-                                       background_normal="", background_down="",
-                                       background_color=(0, 0, 0, 0), opacity=0, disabled=True)
+        self.translate_button = PillButton(text="English", colour="accent", font_size=self.fs_small,
+                                           size_hint_x=None, width=dp(84), opacity=0, disabled=True,
+                                           disabled_color=THEME["on_accent"])
         self.translate_button.bind(on_release=lambda *_: self.toggle_translation())
         self.bind(fs_small=self.translate_button.setter("font_size"))
         bar.add_widget(self.translate_button)
@@ -552,7 +594,7 @@ class KosherNewsApp(App):
                         padding=(self.pad * 1.3, self.pad * 1.3))
         box.bind(minimum_height=box.setter("height"))
         self.story_box = box
-        self.story_meta = WrapLabel(font_size=self.fs_small, color=THEME["grey"])
+        self.story_meta = WrapLabel(font_size=self.fs_small, markup=True, color=THEME["grey"])
         self.story_title = BidiLabel(font_name="Heebo", bold=True, font_size=self.fs_story_title)
         self.story_note = WrapLabel(font_size=self.fs_small, color=THEME["grey"])
         self.story_paragraphs = []   # one label per paragraph (a single huge label is too big to draw)
@@ -591,15 +633,13 @@ class KosherNewsApp(App):
         self.sm.current = "story"
 
     def show_story_text(self, title, text, note=""):
-        when = core.when_text(self.story.get("published"))
-        self.story_meta.text = self.story["source"] + (f"  ·  {when}" if when else "")
-        self.story_meta.color = THEME[core.SOURCE_CATEGORY.get(self.story["source"], "jewish")]
+        self.story_meta.text = meta_markup(self.story)
         self.story_title.logical = title
         for label in self.story_paragraphs:
             self.story_box.remove_widget(label)
         if self.story_note.parent:
             self.story_box.remove_widget(self.story_note)
-        self.story_paragraphs = [BidiLabel(text=p, font_size=self.fs_body, line_height=1.15)
+        self.story_paragraphs = [BidiLabel(text=p, font_size=self.fs_body, line_height=1.15, color=THEME["read"])
                                  for p in text.split("\n") if p.strip()]
         for label in self.story_paragraphs:
             self.story_box.add_widget(label)
@@ -761,7 +801,69 @@ class KosherNewsApp(App):
     def on_key_down(self, window, key, scancode, codepoint, modifiers):
         if key in (27, 1073742094):   # Back / Escape (and SDL's "AC Back")
             return self.on_back()
-        return False
+        action = KEYS.get(key)
+        if action is None:
+            return False
+        screen = self.sm.current
+        if action in ("up", "down"):
+            step = 1 if action == "down" else -1
+            self.scroll_story(step) if screen == "story" else self.move_selection(step)
+        elif action == "ok":
+            if screen == "story":
+                if not self.translate_button.disabled:
+                    self.toggle_translation()
+            else:
+                chosen = self.selected_widget()
+                if chosen:
+                    chosen.dispatch("on_release")
+        elif screen == "list":
+            if action in ("left", "right"):
+                keys = list(self.tabs)
+                place = keys.index(self.view) + (1 if action == "right" else -1)
+                if 0 <= place < len(keys):
+                    self.selected["list"] = None
+                    self.choose_view(keys[place])
+            elif action == "refresh":
+                self.refresh(by_hand=True)
+            elif action == "sites":
+                self.open_sites()
+        return True
+
+    def selectable(self):
+        """(name, widget) of everything the keypad can select on this screen, top to bottom."""
+        if self.sm.current == "sites":
+            return list(self.site_rows.items())
+        return [(w.story["id"] if isinstance(w, StoryCard) else "more", w)
+                for w in self.list_box.children[::-1] if isinstance(w, Selectable)]
+
+    def selected_widget(self):
+        return dict(self.selectable()).get(self.selected.get(self.sm.current))
+
+    def show_selection(self):
+        if self.sm.current in self.selected:
+            for name, widget in self.selectable():
+                widget.select(name == self.selected[self.sm.current])
+
+    def move_selection(self, step):
+        items = self.selectable()
+        if not items:
+            return
+        names = [name for name, _ in items]
+        now = self.selected[self.sm.current]
+        place = names.index(now) + step if now in names else 0
+        place = min(max(place, 0), len(names) - 1)
+        self.selected[self.sm.current] = names[place]
+        self.show_selection()
+        scroll = self.site_scroll if self.sm.current == "sites" else self.scroll
+        if scroll.children[0].height > scroll.height:
+            scroll.scroll_to(items[place][1], padding=dp(8), animate=False)
+
+    def scroll_story(self, step):
+        """Up and down in a story: most of a screen at a time."""
+        extra = self.story_scroll.children[0].height - self.story_scroll.height
+        if extra > 0:
+            y = self.story_scroll.scroll_y - step * self.story_scroll.height * 0.7 / extra
+            self.story_scroll.scroll_y = min(max(y, 0), 1)
 
 
 if __name__ == "__main__":

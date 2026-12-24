@@ -357,7 +357,7 @@ check(S, app.story_title.text == SHOWN_TITLES[0], "story headline")
 check(S, app.story_body_text.startswith("First paragraph") and len(app.story_paragraphs) == 2,
       f"whole article shown, one label per paragraph: {app.story_body_text[:60]!r}")
 check(S, not app.story_note.parent, "no 'summary only' note with a whole article")
-check(S, app.story_meta.text.startswith("Matzav"), "story source")
+check(S, "]Matzav[/color]" in app.story_meta.text, "story source")
 check(S, app.on_back() is True and app.sm.current == "list", "Back returns to the list")
 check(S, app.on_back() is False, "Back on the list (on a computer) is left to Kivy")
 cards[3].dispatch("on_release")
@@ -423,6 +423,39 @@ app.close_story()
 cards[0].dispatch("on_release"); pump()
 check(S, app.translate_button.disabled and app.translate_button.opacity == 0, "no English button on an English story")
 app.close_story()
+
+# The keypad: arrows and OK, or the numbers
+press = lambda *keys: [(app.on_key_down(None, k, 0, "", []), pump()) for k in keys]
+def outlined():
+    return [w for w in app.list_box.children if isinstance(w, main.Selectable) and w._outline_colour.a]
+check(S, not outlined(), "nothing selected until a key is pressed")
+press(274)
+check(S, outlined() == [cards[0]], "down selects the first headline")
+press(ord("8"), 274, 273)
+check(S, outlined() == [cards[1]], "8 and the arrows move the selection")
+press(ord("2"), ord("2"), ord("2"))
+check(S, outlined() == [cards[0]], "up stops at the first headline")
+press(13)
+check(S, app.sm.current == "story" and app.story is cards[0].story, "OK opens the headline")
+press(274, 273, ord("8"))
+check(S, 0 <= app.story_scroll.scroll_y <= 1, "up and down scroll a story")
+press(27)
+check(S, app.sm.current == "list" and outlined() == [cards[0]], "Back: the same headline is still selected")
+press(ord("3"))
+check(S, app.view == "jewish", "3: next tab")
+press(276, 276)
+check(S, app.view == "All", "left: tab before, stops at All")
+press(ord("7"))
+check(S, app.sm.current == "sites", "7 opens Sites")
+press(274, 13)
+first_site = list(app.site_rows)[0]
+check(S, first_site in app.off, "OK switches a site off")
+press(13, 27)
+check(S, app.sm.current == "list" and first_site not in app.off, "and on again")
+wait_for(lambda: not app.fetching and not app.refetch, 5)
+check(S, app.on_key_down(None, ord("x"), 0, "x", []) is False, "other keys are left alone")
+app.selected["list"] = None
+app.show_selection()
 
 # Tabs: All, Jewish, Israel
 ALL_TABS = ["All"] + [c[0] for c in core.USED_CATEGORIES]   # World too in Kosher World News
@@ -516,8 +549,10 @@ count = lambda: len([c for c in app.list_box.children if isinstance(c, main.Stor
 more = [b for b in app.list_box.children if getattr(b, "text", "").startswith("More stories")]
 check(S, count() == main.LIST_PAGE and more and more[0].text == "More stories (5)", "first page of headlines")
 first_card = app.cards["m0"]
+app.selected["list"] = "more"
 more[0].dispatch("on_release"); pump()
 check(S, count() == main.LIST_PAGE + 5 and app.cards["m0"] is first_card, "More stories shows the rest, cards reused")
+check(S, app.selected["list"] == f"m{main.LIST_PAGE}", "the keypad carries on at the first new headline")
 
 check(S, not errors, "errors while running:\n" + "\n".join(errors[:3]))
 

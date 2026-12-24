@@ -14,8 +14,8 @@ The app must be safe on a phone with no internet filter, so it must never open a
 Don't add a way to open a story's web page.
 
 - `news_core.py`: everything except the screens: `SOURCES`, the filter (`BLOCKED`, `BLOCKED_CATEGORIES`), reading feeds, downloads, the saved copy (`news_cache.json`) and the settings (`settings.json`, the chosen source). No Kivy.
-- `main.py`: the Kivy screens (headline list with source buttons and ↻, and one story). Buildozer needs this name.
-- `java/org/koshernews/NewsActivity.java`: passes the Back key to the app as Escape. Some keypad phones report the keypad as a game controller, so without it Back does nothing.
+- `main.py`: the Kivy screens (headline list with tabs, Sites and ↻; one story; Sites). Buildozer needs this name.
+- `java/org/koshernews/NewsActivity.java`: passes the Back key to the app as Escape, and the direction pad and OK as arrows and Enter. Some keypad phones report the keypad as a game controller, so without it these keys do nothing.
 - `fonts/`: Heebo (SIL OFL). `↻` and `‹` come from Kivy's DejaVu Sans.
 
 ## Commands
@@ -46,11 +46,12 @@ The tests use a temporary data folder and fake downloads. They cover the filter 
 - **Speed**: all feeds download at once; up to 12 article pages at once; page reading starts at the marker and stops when the article ends; each story is filtered once. `fetch_all(progress)` reports stories that passed while the rest still download, and the list shows them (`on_progress`) unless the reader has scrolled down or opened a story. The list draws 40 headlines at a time ("More stories") and reuses cards.
 - **Hebrew** (Kivy draws left to right only): `BidiLabel` breaks a Hebrew paragraph into lines itself (`wrap_lines`, measured with the real font) and puts each line in display order (`visual_line`: Hebrew reversed, English words and numbers kept in their order, brackets mirrored), right-aligned. `.logical` keeps the real text. Chip names in Hebrew go through `visual_line` too.
 - **Translate**: a Hebrew story has an "English" button. If it fails, a note right under the headline says why (Google's free address sometimes refuses: 429 or a redirect, `TranslatorBusy`, after one more try). DeepL gives clearer English: with a key in `deepl_key.txt` (added by hand to a private build, never in git; the public build doesn't add one, because anyone could take the key out of the APK) `translate` uses DeepL's API; without a key, or if DeepL fails, Google Translate's free web address (`translate.googleapis.com/translate_a/single?client=gtx`). The English is filtered with the English list before it is shown; a blocked translation isn't shown. Translations are kept in memory only.
-- **Screens**: top bar with the name, "Sites" and ↻; tabs All / Jewish / Israel (/ World in Kosher World News), only for kinds that have a site on, and none but All when only one kind is on; headlines as cards with a coloured stripe for the kind of site. The Sites screen lists the sites by kind; tapping one switches it on or off (at least one stays on). Sites that are off aren't downloaded. `settings.json` keeps `view` (the tab) and `off`.
+- **Screens**: top bar with the name, "Sites" and ↻; tabs All / Jewish / Israel (/ World in Kosher World News), only for kinds that have a site on, and none but All when only one kind is on; headlines as cards with the site's name in the colour of its kind. The look (dark, rounded cards, tabs as blue pills, a blue outline on what the keypad selected) follows Kosher Radio and Kosher Music; colours are in `THEME`. The Sites screen lists the sites by kind; tapping one switches it on or off (at least one stays on). Sites that are off aren't downloaded. `settings.json` keeps `view` (the tab) and `off`.
 
 - On opening: the saved news shows at once, then a download starts. It downloads again every 15 minutes while open, on returning to the app (`on_resume`), and on ↻.
 - A site that fails keeps its saved stories; the status line names it. If every site fails, the saved copy is kept and the status says "Offline".
 - Back: from a story or the Sites screen to the list; on the list, to the home screen (`moveTaskToBack`).
+- **Keypad** (`KEYS`, as in Kosher Radio): up/down or 2/8 move the selection (in a story: scroll), OK/5 opens (in a Hebrew story: English), 1/3 or left/right change tab, 0 downloads, 7 Sites. The outline appears only once a key is pressed.
 - Sizes follow the screen (`update_metrics`): normal, compact (under 640 dp tall or 340 dp wide) and tiny (under 480 dp tall, e.g. about 320×403 dp).
 
 ## Kosher World News
