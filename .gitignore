@@ -4,7 +4,7 @@ __pycache__/
 bin/
 ~$*
 ~WRL*.tmp
-with_bbc_sky.txt
+with_world_sites.txt
 deepl_key.txt
 *.jks
 *.keystore

@@ -4,8 +4,15 @@ An Android app that shows headlines and whole articles from frum news sites, in 
 Hebrew, as plain text. A strict word filter checks every story first. No pictures, no links and
 no browser. Written in Python with Kivy.
 
-Download the latest APK on the phone:
-https://github.com/Vibe-coder-12/kosher-news/releases/download/apk-latest/KosherNews.apk
+## Two versions
+
+This repository makes two apps from the same code. They differ only in the news sites they show.
+Both use the same word filter, and both can be on one phone together.
+
+| App | News sites | Download (open on the phone) |
+|---|---|---|
+| **Kosher Jewish News** | Jewish sites only: Yeshiva World News, Matzav, VIN News, Kikar HaShabbat, HaMechadesh | [KosherJewishNews.apk](https://github.com/Vibe-coder-12/kosher-news/releases/download/apk-latest/KosherJewishNews.apk) |
+| **Kosher World News** | The same Jewish sites, and general news: BBC, Fox, NBC, CBS | [KosherWorldNews.apk](https://github.com/Vibe-coder-12/kosher-news/releases/download/world-apk-latest/KosherWorldNews.apk) |
 
 ## Copyright
 

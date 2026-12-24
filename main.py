@@ -260,7 +260,7 @@ class SiteRow(ButtonBehavior, BoxLayout):
 
 # ── The app ──────────────────────────────────────────────────────────────────
 class KosherNewsApp(App):
-    title = "Kosher News"
+    title = "Kosher World News" if core.WITH_WORLD_SITES else "Kosher Jewish News"
     fs_title = NumericProperty(sp(20))
     fs_headline = NumericProperty(sp(16))
     fs_small = NumericProperty(sp(13))
@@ -329,7 +329,7 @@ class KosherNewsApp(App):
         bar = BoxLayout(size_hint_y=None, height=self.bar_h, padding=(self.pad, 0, 0, 0))
         self.bind(bar_h=bar.setter("height"))
         Background.paint(bar, THEME["bar"])
-        self.title_label = Label(text="Kosher News +" if core.WITH_BBC_SKY else "Kosher News", font_name="Heebo", bold=True,
+        self.title_label = Label(text="Kosher World News" if core.WITH_WORLD_SITES else "Kosher Jewish News", font_name="Heebo", bold=True,
                                  font_size=self.fs_title, color=THEME["text"],
                                  halign="left", valign="middle")
         self.title_label.bind(size=lambda w, s: setattr(w, "text_size", s))

@@ -425,7 +425,7 @@ check(S, app.translate_button.disabled and app.translate_button.opacity == 0, "n
 app.close_story()
 
 # Tabs: All, Jewish, Israel
-ALL_TABS = ["All"] + [c[0] for c in core.USED_CATEGORIES]   # World too in the test version
+ALL_TABS = ["All"] + [c[0] for c in core.USED_CATEGORIES]   # World too in Kosher World News
 check(S, list(app.tabs) == ALL_TABS, f"tabs: {list(app.tabs)}")
 app.tabs["israel"].dispatch("on_release")
 pump()
@@ -451,7 +451,7 @@ pump()
 check(S, app.site_rows["HaMechadesh"].state_label.text == "Off", "a site switched off shows Off")
 check(S, app.on_back() is True and app.sm.current == "list", "Back from Sites")
 pump()
-check(S, list(app.tabs) == (["All"] if not core.WITH_BBC_SKY else ["All", "jewish", "world"]), f"no tabs left to choose when only one kind is on: {list(app.tabs)}")
+check(S, list(app.tabs) == (["All"] if not core.WITH_WORLD_SITES else ["All", "jewish", "world"]), f"no tabs left to choose when only one kind is on: {list(app.tabs)}")
 shown = [c.story["source"] for c in app.list_box.children if isinstance(c, main.StoryCard)]
 check(S, "HaMechadesh" not in shown and len(shown) == 3, f"switched-off site hidden: {shown}")
 check(S, json.load(open(os.path.join(app.user_data_dir, "settings.json")))["off"] == ["HaMechadesh", "Kikar HaShabbat"],

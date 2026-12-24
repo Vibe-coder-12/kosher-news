@@ -44,8 +44,8 @@ SOURCES = [
     ("Kikar HaShabbat", "כיכר השבת", "https://www.kikar.co.il/feed", "<article"),
     ("HaMechadesh", "המחדש", "https://www.hm-news.co.il/feed/", None),
 ]
-# A test version ("Kosher News + BBC Sky") adds these, to see whether the filter
-# copes with general news. It is built only when with_bbc_sky.txt is next to this file
+# The second version of the app ("Kosher World News") adds these general news sites.
+# It is built only when with_world_sites.txt is next to this file
 # (the GitHub build makes it for that version). A page that doesn't match its marker
 # shows the summary. A marker can also be a tuple: each is tried in turn.
 # The American sites' markers were found by tools/probe_layout.py, run on GitHub.
@@ -56,8 +56,8 @@ EXTRA_SOURCES = [
     ("NBC News", "NBC", "https://feeds.nbcnews.com/nbcnews/public/news", "article-body"),
     ("CBS News", "CBS", "https://www.cbsnews.com/latest/rss/main", "<article"),
 ]
-WITH_BBC_SKY = os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "with_bbc_sky.txt"))
-if WITH_BBC_SKY:
+WITH_WORLD_SITES = os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "with_world_sites.txt"))
+if WITH_WORLD_SITES:
     SOURCES = SOURCES + EXTRA_SOURCES
 SOURCE_NAMES = [s[0] for s in SOURCES]
 ARTICLE_MARKERS = {s[0]: s[3] for s in SOURCES}

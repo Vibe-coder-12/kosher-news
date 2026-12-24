@@ -1,7 +1,7 @@
 [app]
 
 # (str) Title of your application
-title = Kosher News
+title = Kosher Jewish News
 
 # (str) Package name
 package.name = koshernews
