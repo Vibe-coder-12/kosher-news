@@ -16,6 +16,7 @@ Don't add a way to open a story's web page.
 - `news_core.py`: everything except the screens: `SOURCES`, the filter (`BLOCKED`, `BLOCKED_CATEGORIES`), reading feeds, downloads, the saved copy (`news_cache.json`) and the settings (`settings.json`, the chosen source). No Kivy.
 - `main.py`: the Kivy screens (headline list with tabs, Sites and ↻; one story; Sites). Buildozer needs this name.
 - `java/org/koshernews/NewsActivity.java`: passes the Back key to the app as Escape, and the direction pad and OK as arrows and Enter. Some keypad phones report the keypad as a game controller, so without it these keys do nothing.
+- `icon.png` (blue, Magen David: Kosher Jewish News) and `icon_world.png` (orange, globe: Kosher World News; the build copies it over `icon.png`): drawn by `tools/make_icons.py`.
 - `fonts/`: Heebo (SIL OFL). `↻` and `‹` come from Kivy's DejaVu Sans.
 
 ## Commands

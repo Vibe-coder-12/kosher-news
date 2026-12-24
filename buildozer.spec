@@ -26,7 +26,7 @@ source.exclude_dirs = tests, bin, java, .buildozer, .github, __pycache__
 
 # (list) List of exclusions using pattern matching
 # Do not prefix with './'
-source.exclude_patterns = preview_*.py
+source.exclude_patterns = preview_*.py, icon_world.png
 
 # (str) Application versioning (method 1)
 version = 1.0

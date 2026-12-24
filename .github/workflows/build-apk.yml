@@ -31,6 +31,7 @@ jobs:
         if: matrix.variant == 'world'
         run: |
           echo "General news sites added" > with_world_sites.txt
+          cp icon_world.png icon.png
           sed -i -e 's/^title = Kosher Jewish News$/title = Kosher World News/'                  -e 's/^package.name = koshernews$/package.name = koshernewsplus/' buildozer.spec
           grep -E "^(title|package.name)" buildozer.spec
 
