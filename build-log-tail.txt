@@ -1,0 +1,600 @@
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_sha2.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/xxlimited.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_multibytecodec.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_posixsubprocess.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_interpreters.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/mmap.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_interpchannels.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_remote_debugging.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/xxsubtype.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_testsinglephase.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_statistics.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/syslog.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/termios.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_asyncio.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_testclinic.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/xxlimited_35.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/cmath.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/pyexpat.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/math.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_bisect.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_queue.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_testclinic_limited.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_codecs_tw.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_interpqueues.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_testinternalcapi.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_blake2.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_hmac.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/array.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_testbuffer.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/zlib.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_testimportmultiple.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_md5.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_ctypes.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/select.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_codecs_cn.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_codecs_jp.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_testcapi.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/fcntl.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_sha3.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/unicodedata.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_sha1.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_hashlib.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_ctypes_test.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_codecs_hk.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_xxtestfuzz.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_sqlite3.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_testlimitedcapi.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_ssl.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_elementtree.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/binascii.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_testmultiphase.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_socket.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_codecs_kr.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_csv.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/Modules/_decimal.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/libpython3.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/libpython3.14.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_pickle.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/resource.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_codecs_iso2022.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_heapq.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_lsprof.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_random.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_zoneinfo.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_json.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_struct.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_sha2.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/xxlimited.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_multibytecodec.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_posixsubprocess.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_interpreters.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/mmap.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_interpchannels.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_remote_debugging.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/xxsubtype.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_testsinglephase.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_statistics.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/syslog.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/termios.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_asyncio.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_testclinic.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/xxlimited_35.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/cmath.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/pyexpat.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/math.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_bisect.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_queue.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_testclinic_limited.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_codecs_tw.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_interpqueues.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_testinternalcapi.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_blake2.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_hmac.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/array.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_testbuffer.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/zlib.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_testimportmultiple.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_md5.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_ctypes.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/select.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_codecs_cn.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_codecs_jp.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_testcapi.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/fcntl.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_sha3.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/unicodedata.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_sha1.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_hashlib.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_ctypes_test.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_codecs_hk.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_xxtestfuzz.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_sqlite3.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_testlimitedcapi.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_ssl.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_elementtree.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/binascii.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_testmultiphase.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_socket.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_codecs_kr.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_csv.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_decimal.cpython-314-arm-linux-androideabi.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/armeabi-v7a__ndk_target_24/python3/android-build/android-root/lib/libpython3.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/libpythonbin.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_asyncio.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_hashlib.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_socket.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_multibytecodec.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_elementtree.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/xxlimited.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_statistics.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_blake2.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/mmap.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_interpreters.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_json.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_testinternalcapi.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_csv.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/xxlimited_35.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_testlimitedcapi.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_heapq.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/cmath.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_testcapi.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_sha3.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_codecs_tw.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_decimal.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_codecs_cn.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/binascii.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_sqlite3.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_lsprof.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_sha2.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_testsinglephase.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/select.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_remote_debugging.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_xxtestfuzz.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_testbuffer.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_ctypes.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_testmultiphase.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_ctypes_test.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/unicodedata.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_bisect.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/xxsubtype.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_zoneinfo.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/fcntl.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_ssl.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/pyexpat.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_codecs_iso2022.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_struct.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_testclinic_limited.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_interpqueues.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/syslog.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_interpchannels.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_codecs_hk.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_posixsubprocess.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_codecs_kr.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/array.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_testclinic.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_pickle.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_random.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/math.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_md5.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_hmac.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_sha1.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_testimportmultiple.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_queue.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/resource.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/termios.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/_codecs_jp.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/build/lib.android-24-arm64_v8a-3.14/zlib.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/libpython3.14.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_asyncio.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_hashlib.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_socket.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_multibytecodec.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_elementtree.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/xxlimited.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_statistics.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_blake2.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/mmap.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_interpreters.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_json.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_testinternalcapi.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_csv.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/xxlimited_35.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_testlimitedcapi.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_heapq.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/cmath.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_testcapi.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_sha3.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_codecs_tw.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_decimal.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_codecs_cn.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/binascii.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_sqlite3.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_lsprof.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_sha2.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_testsinglephase.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/select.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_remote_debugging.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_xxtestfuzz.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_testbuffer.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_ctypes.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_testmultiphase.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_ctypes_test.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/unicodedata.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_bisect.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/xxsubtype.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_zoneinfo.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/fcntl.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_ssl.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/pyexpat.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_codecs_iso2022.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_struct.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_testclinic_limited.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_interpqueues.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/syslog.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_interpchannels.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_codecs_hk.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_posixsubprocess.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_codecs_kr.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/array.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_testclinic.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_pickle.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_random.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/math.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_md5.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_hmac.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_sha1.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_testimportmultiple.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_queue.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/resource.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/termios.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/_codecs_jp.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/Modules/zlib.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/libpython3.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/libpython3.14.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_asyncio.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_hashlib.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_socket.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_multibytecodec.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_elementtree.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/xxlimited.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_statistics.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_blake2.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/mmap.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_interpreters.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_json.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_testinternalcapi.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_csv.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/xxlimited_35.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_testlimitedcapi.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_heapq.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/cmath.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_testcapi.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_sha3.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_codecs_tw.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_decimal.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_codecs_cn.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/binascii.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_sqlite3.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_lsprof.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_sha2.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_testsinglephase.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/select.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_remote_debugging.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_xxtestfuzz.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_testbuffer.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_ctypes.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_testmultiphase.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_ctypes_test.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/unicodedata.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_bisect.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/xxsubtype.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_zoneinfo.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/fcntl.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_ssl.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/pyexpat.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_codecs_iso2022.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_struct.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_testclinic_limited.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_interpqueues.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/syslog.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_interpchannels.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_codecs_hk.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_posixsubprocess.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_codecs_kr.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/array.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_testclinic.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_pickle.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_random.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/math.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_md5.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_hmac.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_sha1.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_testimportmultiple.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_queue.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/resource.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/termios.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/_codecs_jp.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/python3.14/lib-dynload/zlib.cpython-314-aarch64-linux-android.so
+[1m[90m[DEBUG][39m[0m:   	./other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build/android-root/lib/libpython3.so
+[1m[90m[DEBUG][39m[0m:   	./bootstrap_builds/sdl2/obj/local/armeabi-v7a/libSDL2.so
+[1m[90m[DEBUG][39m[0m:   	./bootstrap_builds/sdl2/obj/local/armeabi-v7a/libmain.so
+[1m[90m[DEBUG][39m[0m:   	./bootstrap_builds/sdl2/obj/local/armeabi-v7a/libSDL2_image.so
+[1m[90m[DEBUG][39m[0m:   	./bootstrap_builds/sdl2/obj/local/armeabi-v7a/libSDL2_ttf.so
+[1m[90m[DEBUG][39m[0m:   	./bootstrap_builds/sdl2/obj/local/armeabi-v7a/libSDL2_mixer.so
+[1m[90m[DEBUG][39m[0m:   	./bootstrap_builds/sdl2/obj/local/arm64-v8a/libSDL2.so
+[1m[90m[DEBUG][39m[0m:   	./bootstrap_builds/sdl2/obj/local/arm64-v8a/libmain.so
+[1m[90m[DEBUG][39m[0m:   	./bootstrap_builds/sdl2/obj/local/arm64-v8a/libSDL2_image.so
+[1m[90m[DEBUG][39m[0m:   	./bootstrap_builds/sdl2/obj/local/arm64-v8a/libSDL2_ttf.so
+[1m[90m[DEBUG][39m[0m:   	./bootstrap_builds/sdl2/obj/local/arm64-v8a/libSDL2_mixer.so
+[1m[90m[DEBUG][39m[0m:   	./bootstrap_builds/sdl2/libs/armeabi-v7a/libSDL2.so
+[1m[90m[DEBUG][39m[0m:   	./bootstrap_builds/sdl2/libs/armeabi-v7a/libmain.so
+[1m[90m[DEBUG][39m[0m:   	./bootstrap_builds/sdl2/libs/armeabi-v7a/libSDL2_image.so
+[1m[90m[DEBUG][39m[0m:   	./bootstrap_builds/sdl2/libs/armeabi-v7a/libSDL2_ttf.so
+[1m[90m[DEBUG][39m[0m:   	./bootstrap_builds/sdl2/libs/armeabi-v7a/libSDL2_mixer.so
+[1m[90m[DEBUG][39m[0m:   	./bootstrap_builds/sdl2/libs/arm64-v8a/libSDL2.so
+[1m[90m[DEBUG][39m[0m:   	./bootstrap_builds/sdl2/libs/arm64-v8a/libmain.so
+[1m[90m[DEBUG][39m[0m:   	./bootstrap_builds/sdl2/libs/arm64-v8a/libSDL2_image.so
+[1m[90m[DEBUG][39m[0m:   	./bootstrap_builds/sdl2/libs/arm64-v8a/libSDL2_ttf.so
+[1m[90m[DEBUG][39m[0m:   	./bootstrap_builds/sdl2/libs/arm64-v8a/libSDL2_mixer.so
+stty: 'standard input': Inappropriate ioctl for device
+[1m[90m[DEBUG][39m[0m:   [90m->[0m running find . -iname *.so -exec /home/runner/.buildozer/android/platform/android-ndk-r28c/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-strip --strip-unneeded {} ;[0m
+[1m[INFO][0m:    [36m<- directory context /home/runner/work/kosher-news/kosher-news/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build[39m
+[1m[INFO][0m:    [36m<- directory context /home/runner/work/kosher-news/kosher-news/.buildozer/android/platform/python-for-android[39m
+[1m[INFO][0m:    *** PYTHON PACKAGE / PROJECT INSTALL STAGE FOR ARCH: armeabi-v7a ***
+stty: 'standard input': Inappropriate ioctl for device
+[1m[90m[DEBUG][39m[0m:   [90m->[0m running pip3 install certifi chardet charset_normalizer filetype idna requests six urllib3 --dry-run --break-system-packages --ignore-installed --disable-pip-version-check --only-binary=:all: --report /tmp/tmpyf0qj_jc -q --platform=android_24_arm --python-version 3.14.2[0m
+[1m[INFO][0m:    Extra resolved pure python dependencies :
+[1m[INFO][0m:     
+[1m[INFO][0m:     
+[1m[INFO][0m:    The requirements (certifi, chardet, charset_normalizer, filetype, idna, requests, six, urllib3) don't have recipes, attempting to install them with pip
+[1m[INFO][0m:    If this fails, it may mean that the module has compiled components and needs a recipe.
+[1m[INFO][0m:    [36m-> directory context /home/runner/work/kosher-news/kosher-news/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build[39m
+stty: 'standard input': Inappropriate ioctl for device
+[1m[90m[DEBUG][39m[0m:   [90m->[0m running python -m venv venv[0m
+[1m[INFO][0m:    Upgrade pip to latest version
+stty: 'standard input': Inappropriate ioctl for device
+[1m[90m[DEBUG][39m[0m:   [90m->[0m running bash -c source venv/bin/activate && pip install -U pip[0m
+[1m[90m[DEBUG][39m[0m:   	Traceback (most recent call last):
+[1m[90m[DEBUG][39m[0m:   	  File [35m"/home/runner/work/kosher-news/kosher-news/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/venv/bin/pip"[0m, line [35m3[0m, in [35m<module>[0m
+[1m[90m[DEBUG][39m[0m:   	    from pip._internal.cli.main import main
+[1m[90m[DEBUG][39m[0m:   	  File [35m"/home/runner/work/kosher-news/kosher-news/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/venv/lib/python3.14/site-packages/pip/_internal/cli/main.py"[0m, line [35m11[0m, in [35m<module>[0m
+[1m[90m[DEBUG][39m[0m:   	    from pip._internal.cli.autocompletion import autocomplete
+[1m[90m[DEBUG][39m[0m:   	  File [35m"/home/runner/work/kosher-news/kosher-news/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/venv/lib/python3.14/site-packages/pip/_internal/cli/autocompletion.py"[0m, line [35m12[0m, in [35m<module>[0m
+[1m[90m[DEBUG][39m[0m:   	    from pip._internal.cli.main_parser import create_main_parser
+[1m[90m[DEBUG][39m[0m:   	  File [35m"/home/runner/work/kosher-news/kosher-news/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/venv/lib/python3.14/site-packages/pip/_internal/cli/main_parser.py"[0m, line [35m9[0m, in [35m<module>[0m
+[1m[90m[DEBUG][39m[0m:   	    from pip._internal.build_env import get_runnable_pip
+[1m[90m[DEBUG][39m[0m:   	  File [35m"/home/runner/work/kosher-news/kosher-news/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/venv/lib/python3.14/site-packages/pip/_internal/build_env/__init__.py"[0m, line [35m8[0m, in [35m<module>[0m
+[1m[90m[DEBUG][39m[0m:   	    from pip._internal.build_env.installer import (
+[1m[90m[DEBUG][39m[0m:   	    ...<2 lines>...
+[1m[90m[DEBUG][39m[0m:   	    )
+[1m[90m[DEBUG][39m[0m:   	  File [35m"/home/runner/work/kosher-news/kosher-news/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/venv/lib/python3.14/site-packages/pip/_internal/build_env/installer.py"[0m, line [35m21[0m, in [35m<module>[0m
+[1m[90m[DEBUG][39m[0m:   	    from pip._internal.utils.logging import VERBOSE, capture_logging
+[1m[90m[DEBUG][39m[0m:   	[1;35mImportError[0m: [35mcannot import name 'capture_logging' from 'pip._internal.utils.logging' (/home/runner/work/kosher-news/kosher-news/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/venv/lib/python3.14/site-packages/pip/_internal/utils/logging.py)[0m
+Exception in thread background thread for pid 97000:
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/threading.py", line 1045, in _bootstrap_inner
+    self.run()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/threading.py", line 982, in run
+    self._target(*self._args, **self._kwargs)
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sh/__init__.py", line 1709, in wrap
+    fn(*rgs, **kwargs)
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sh/__init__.py", line 2720, in background_thread
+    handle_exit_code(exit_code)
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sh/__init__.py", line 2411, in fn
+    return self.command.handle_command_exit_code(exit_code)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sh/__init__.py", line 820, in handle_command_exit_code
+    raise exc
+sh.ErrorReturnCode_1: 
+
+  RAN: /usr/bin/bash -c 'source venv/bin/activate && pip install -U pip'
+
+  STDOUT:
+Traceback (most recent call last):
+  File [35m"/home/runner/work/kosher-news/kosher-news/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/venv/bin/pip"[0m, line [35m3[0m, in [35m<module>[0m
+    from pip._internal.cli.main import main
+  File [35m"/home/runner/work/kosher-news/kosher-news/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/venv/lib/python3.14/site-packages/pip/_internal/cli/main.py"[0m, line [35m11[0m, in [35m<module>[0m
+    from pip._internal.cli.autocompletion import autocomplete
+  File [35m"/home/runner/work/kosher-news/kosher-news/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/venv/lib/python3.14/site-packages/pip/_internal/cli/autocompletion.py"[0m, line [35m12[0m, in [35m<module>[0m
+    from pip._internal.cli.main_parser import create_main_parser
+  File [35m"/home/runner/work/kosher-news/kosher-news/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/venv/lib/python3.14/site-packages/pip/_internal/cli/main_parser.py"[0m, line [35m9[0m, in [35m<module>[0m
+    from pip._internal.build_env import get_runnable_pip
+  File [35m"/home/runner/work/kosher-news/kosher-news/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/venv/lib/python3.14/site-packages/pip/_internal/build_env/__init__.py"[0m, line [35m8[0m, in [35m<module>[0m
+    from pip._internal.build_env.installer import (
+    ...<2 lines>...
+    )
+  File [35m"/home/runner/work/kosher-news/kosher-news/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/venv/lib/python3.14/site-packages/pip/_internal/build_env/installer.py"[0m, line [35m21[0m, in [35m<module>[0m
+    from pip._internal.utils.logging import VERBOSE, capture_logging
+[1;35mImportError[0m: [35mcannot import name 'capture_logging' from 'pip._internal.utils.logging' (/home/runner/work/kosher-news/kosher-news/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/venv/lib/python3.14/site-packages/pip/_internal/utils/logging.py)[0m
+
+
+  STDERR:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/runner/work/kosher-news/kosher-news/.buildozer/android/platform/python-for-android/pythonforandroid/toolchain.py", line 1290, in <module>
+    main()
+  File "/home/runner/work/kosher-news/kosher-news/.buildozer/android/platform/python-for-android/pythonforandroid/entrypoints.py", line 18, in main
+    ToolchainCL()
+  File "/home/runner/work/kosher-news/kosher-news/.buildozer/android/platform/python-for-android/pythonforandroid/toolchain.py", line 721, in __init__
+    getattr(self, command)(args)
+  File "/home/runner/work/kosher-news/kosher-news/.buildozer/android/platform/python-for-android/pythonforandroid/toolchain.py", line 104, in wrapper_func
+    build_dist_from_args(ctx, dist, args)
+  File "/home/runner/work/kosher-news/kosher-news/.buildozer/android/platform/python-for-android/pythonforandroid/toolchain.py", line 163, in build_dist_from_args
+    build_recipes(build_order, python_modules, ctx,
+  File "/home/runner/work/kosher-news/kosher-news/.buildozer/android/platform/python-for-android/pythonforandroid/build.py", line 554, in build_recipes
+    run_pymodules_install(
+  File "/home/runner/work/kosher-news/kosher-news/.buildozer/android/platform/python-for-android/pythonforandroid/build.py", line 877, in run_pymodules_install
+    shprint(sh.bash, '-c', (
+  File "/home/runner/work/kosher-news/kosher-news/.buildozer/android/platform/python-for-android/pythonforandroid/logger.py", line 174, in shprint
+    for line in output:
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sh/__init__.py", line 876, in __next__
+    self.wait()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sh/__init__.py", line 793, in wait
+    self.handle_command_exit_code(exit_code)
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sh/__init__.py", line 820, in handle_command_exit_code
+    raise exc
+sh.ErrorReturnCode_1: 
+
+  RAN: /usr/bin/bash -c 'source venv/bin/activate && pip install -U pip'
+
+  STDOUT:
+Traceback (most recent call last):
+  File [35m"/home/runner/work/kosher-news/kosher-news/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/venv/bin/pip"[0m, line [35m3[0m, in [35m<module>[0m
+    from pip._internal.cli.main import main
+  File [35m"/home/runner/work/kosher-news/kosher-news/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/venv/lib/python3.14/site-packages/pip/_internal/cli/main.py"[0m, line [35m11[0m, in [35m<module>[0m
+    from pip._internal.cli.autocompletion import autocomplete
+  File [35m"/home/runner/work/kosher-news/kosher-news/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/venv/lib/python3.14/site-packages/pip/_internal/cli/autocompletion.py"[0m, line [35m12[0m, in [35m<module>[0m
+    from pip._internal.cli.main_parser import create_main_parser
+  File [35m"/home/runner/work/kosher-news/kosher-news/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/venv/lib/python3.14/site-packages/pip/_internal/cli/main_parser.py"[0m, line [35m9[0m, in [35m<module>[0m
+    from pip._internal.build_env import get_runnable_pip
+  File [35m"/home/runner/work/kosher-news/kosher-news/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/venv/lib/python3.14/site-packages/pip/_internal/build_env/__init__.py"[0m, line [35m8[0m, in [35m<module>[0m
+    from pip._internal.build_env.installer import (
+    ...<2 lines>...
+    )
+  File [35m"/home/runner/work/kosher-news/kosher-news/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/venv/lib/python3.14/site-packages/pip/_internal/build_env/installer.py"[0m, line [35m21[0m, in [35m<module>[0m
+    from pip._internal.utils.logging import VERBOSE, capture_logging
+[1;35mImportError[0m: [35mcannot import name 'capture_logging' from 'pip._internal.utils.logging' (/home/runner/work/kosher-news/kosher-news/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a/build/venv/lib/python3.14/site-packages/pip/_internal/utils/logging.py)[0m
+
+
+  STDERR:
+
+[0m[1;31m# Command failed: ['/opt/hostedtoolcache/Python/3.11.18/x64/bin/python', '-m', 'pythonforandroid.toolchain', 'create', '--dist_name=koshernewsplus', '--bootstrap=sdl2', '--requirements=python3,kivy==2.3.1,pyjnius,requests==2.32.3,urllib3==2.2.3,certifi,idna,charset_normalizer==3.4.9', '--arch=arm64-v8a', '--arch=armeabi-v7a', '--copy-libs', '--color=always', '--storage-dir=/home/runner/work/kosher-news/kosher-news/.buildozer/android/platform/build-arm64-v8a_armeabi-v7a', '--ndk-api=24', '--ignore-setup-py', '--activity-class-name=org.koshernews.NewsActivity', '--debug'][0m
+[0m[1;31m# ENVIRONMENT:[0m
+[0m[1;31m#     SHELL = '/bin/bash'[0m
+[0m[1;31m#     SELENIUM_JAR_PATH = '/usr/share/java/selenium-server.jar'[0m
+[0m[1;31m#     P4A_RELEASE_KEYSTORE_PASSWD = '***'[0m
+[0m[1;31m#     CONDA = '/usr/share/miniconda'[0m
+[0m[1;31m#     GITHUB_WORKSPACE = '/home/runner/work/kosher-news/kosher-news'[0m
+[0m[1;31m#     JAVA_HOME_11_X64 = '/usr/lib/jvm/temurin-11-jdk-amd64'[0m
+[0m[1;31m#     JAVA_HOME_25_X64 = '/usr/lib/jvm/temurin-25-jdk-amd64'[0m
+[0m[1;31m#     PKG_CONFIG_PATH = '/opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig'[0m
+[0m[1;31m#     GITHUB_PATH = '/home/runner/work/_temp/_runner_file_commands/add_path_d6423237-6847-4d83-b1c5-2ace8f8044c7'[0m
+[0m[1;31m#     GITHUB_ACTION = '__run_4'[0m
+[0m[1;31m#     JAVA_HOME = '/opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64'[0m
+[0m[1;31m#     GITHUB_RUN_NUMBER = '6'[0m
+[0m[1;31m#     RUNNER_NAME = 'GitHub Actions 1000000200'[0m
+[0m[1;31m#     GRADLE_HOME = '/usr/share/gradle-9.9.4'[0m
+[0m[1;31m#     GITHUB_REPOSITORY_OWNER_ID = '232116723'[0m
+[0m[1;31m#     ACTIONS_RUNNER_ACTION_ARCHIVE_CACHE = '/opt/actionarchivecache'[0m
+[0m[1;31m#     XDG_CONFIG_HOME = '/home/runner/.config'[0m
+[0m[1;31m#     Python_ROOT_DIR = '/opt/hostedtoolcache/Python/3.11.18/x64'[0m
+[0m[1;31m#     DOTNET_SKIP_FIRST_TIME_EXPERIENCE = '1'[0m
+[0m[1;31m#     ANT_HOME = '/usr/share/ant'[0m
+[0m[1;31m#     JAVA_HOME_8_X64 = '/usr/lib/jvm/temurin-8-jdk-amd64'[0m
+[0m[1;31m#     P4A_RELEASE_KEYALIAS = 'koshernews'[0m
+[0m[1;31m#     GITHUB_TRIGGERING_ACTOR = 'Vibe-coder-12'[0m
+[0m[1;31m#     pythonLocation = '/opt/hostedtoolcache/Python/3.11.18/x64'[0m
+[0m[1;31m#     GITHUB_REF_TYPE = 'branch'[0m
+[0m[1;31m#     HOMEBREW_CLEANUP_PERIODIC_FULL_DAYS = '3650'[0m
+[0m[1;31m#     ACTIONS_RUNNER_RETURN_JOB_RESULT_FOR_HOSTED = '1'[0m
+[0m[1;31m#     ANDROID_NDK = '/usr/local/lib/android/sdk/ndk/27.3.13750724'[0m
+[0m[1;31m#     BOOTSTRAP_HASKELL_NONINTERACTIVE = '1'[0m
+[0m[1;31m#     PWD = '/home/runner/work/kosher-news/kosher-news'[0m
+[0m[1;31m#     PIPX_BIN_DIR = '/opt/pipx_bin'[0m
+[0m[1;31m#     LOGNAME = 'runner'[0m
+[0m[1;31m#     GITHUB_ARTIFACTS_LIST = '/home/runner/work/_temp/_runner_file_commands/artifacts_list_d6423237-6847-4d83-b1c5-2ace8f8044c7'[0m
+[0m[1;31m#     GITHUB_REPOSITORY_ID = '1508512116'[0m
+[0m[1;31m#     GITHUB_ACTIONS = 'true'[0m
+[0m[1;31m#     USE_BAZEL_FALLBACK_VERSION = 'silent:'[0m
+[0m[1;31m#     ANDROID_NDK_LATEST_HOME = '/usr/local/lib/android/sdk/ndk/30.0.16248370'[0m
+[0m[1;31m#     SYSTEMD_EXEC_PID = '1517'[0m
+[0m[1;31m#     P4A_RELEASE_KEYALIAS_PASSWD = '***'[0m
+[0m[1;31m#     GITHUB_SHA = 'ae72d64eb00a710097167d5dfc3e2379686e39ab'[0m
+[0m[1;31m#     GITHUB_WORKFLOW_REF = 'Vibe-coder-12/kosher-news/.github/workflows/build-apk.yml@refs/heads/main'[0m
+[0m[1;31m#     POWERSHELL_DISTRIBUTION_CHANNEL = 'GitHub-Actions-Linux'[0m
+[0m[1;31m#     RUNNER_ENVIRONMENT = 'github-hosted'[0m
+[0m[1;31m#     DOTNET_MULTILEVEL_LOOKUP = '0'[0m
+[0m[1;31m#     GOROOT_1_27_X64 = '/opt/hostedtoolcache/go/1.27.5/x64'[0m
+[0m[1;31m#     GITHUB_REF = 'refs/heads/main'[0m
+[0m[1;31m#     RUNNER_OS = 'Linux'[0m
+[0m[1;31m#     GITHUB_REF_PROTECTED = 'false'[0m
+[0m[1;31m#     HOME = '/home/runner'[0m
+[0m[1;31m#     GITHUB_API_URL = 'https://api.github.com'[0m
+[0m[1;31m#     LANG = 'C.UTF-8'[0m
+[0m[1;31m#     GOROOT_1_25_X64 = '/opt/hostedtoolcache/go/1.25.14/x64'[0m
+[0m[1;31m#     RUNNER_TRACKING_ID = 'github_51576f60-2d00-44c8-9702-314c61940d2a'[0m
+[0m[1;31m#     RUNNER_ARCH = 'X64'[0m
+[0m[1;31m#     RUNNER_TEMP = '/home/runner/work/_temp'[0m
+[0m[1;31m#     GITHUB_STATE = '/home/runner/work/_temp/_runner_file_commands/save_state_d6423237-6847-4d83-b1c5-2ace8f8044c7'[0m
+[0m[1;31m#     EDGEWEBDRIVER = '/usr/local/share/edge_driver'[0m
+[0m[1;31m#     JAVA_HOME_21_X64 = '/usr/lib/jvm/temurin-21-jdk-amd64'[0m
+[0m[1;31m#     GITHUB_ENV = '/home/runner/work/_temp/_runner_file_commands/set_env_d6423237-6847-4d83-b1c5-2ace8f8044c7'[0m
+[0m[1;31m#     GITHUB_EVENT_PATH = '/home/runner/work/_temp/_github_workflow/event.json'[0m
+[0m[1;31m#     INVOCATION_ID = '5f17086b520845ffb464e78e49bfb91b'[0m
+[0m[1;31m#     GITHUB_EVENT_NAME = 'push'[0m
+[0m[1;31m#     GITHUB_RUN_ID = '51801471349'[0m
+[0m[1;31m#     JAVA_HOME_17_X64 = '/opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64'[0m
+[0m[1;31m#     ANDROID_NDK_HOME = '/usr/local/lib/android/sdk/ndk/27.3.13750724'[0m
+[0m[1;31m#     GITHUB_STEP_SUMMARY = '/home/runner/work/_temp/_runner_file_commands/step_summary_d6423237-6847-4d83-b1c5-2ace8f8044c7'[0m
+[0m[1;31m#     HOMEBREW_NO_AUTO_UPDATE = '1'[0m
+[0m[1;31m#     GITHUB_ACTOR = 'Vibe-coder-12'[0m
+[0m[1;31m#     NVM_DIR = '/home/runner/.nvm'[0m
+[0m[1;31m#     SGX_AESM_ADDR = '1'[0m
+[0m[1;31m#     GITHUB_RUN_ATTEMPT = '1'[0m
+[0m[1;31m#     ANDROID_HOME = '/usr/local/lib/android/sdk'[0m
+[0m[1;31m#     GITHUB_GRAPHQL_URL = 'https://api.github.com/graphql'[0m
+[0m[1;31m#     ACCEPT_EULA = 'Y'[0m
+[0m[1;31m#     P4A_RELEASE_KEYSTORE = '/home/runner/work/_temp/app.jks'[0m
+[0m[1;31m#     USER = 'runner'[0m
+[0m[1;31m#     PSModulePath = '/root/.local/share/powershell/Modules:/usr/local/share/powershell/Modules:/opt/microsoft/powershell/7/Modules:/usr/share/az_15.6.1'[0m
+[0m[1;31m#     GITHUB_SERVER_URL = 'https://github.com'[0m
+[0m[1;31m#     PIPX_HOME = '/opt/pipx'[0m
+[0m[1;31m#     GECKOWEBDRIVER = '/usr/local/share/gecko_driver'[0m
+[0m[1;31m#     CHROMEWEBDRIVER = '/usr/local/share/chromedriver-linux64'[0m
+[0m[1;31m#     SHLVL = '0'[0m
+[0m[1;31m#     ANDROID_SDK_ROOT = '/usr/local/lib/android/sdk'[0m
+[0m[1;31m#     VCPKG_INSTALLATION_ROOT = '/usr/local/share/vcpkg'[0m
+[0m[1;31m#     GITHUB_ACTOR_ID = '232116723'[0m
+[0m[1;31m#     ACTIONS_ORCHESTRATION_ID = 'dbaf26fa-ce83-8ff2-9be8-efd9accfabb0.build.world'[0m
+[0m[1;31m#     RUNNER_TOOL_CACHE = '/opt/hostedtoolcache'[0m
+[0m[1;31m#     ImageVersion = '20261213.390.1'[0m
+[0m[1;31m#     Python3_ROOT_DIR = '/opt/hostedtoolcache/Python/3.11.18/x64'[0m
+[0m[1;31m#     DOTNET_NOLOGO = '1'[0m
+[0m[1;31m#     GITHUB_ARTIFACTS = '/home/runner/work/_temp/_runner_file_commands/artifacts_d6423237-6847-4d83-b1c5-2ace8f8044c7'[0m
+[0m[1;31m#     GITHUB_WORKFLOW_SHA = 'ae72d64eb00a710097167d5dfc3e2379686e39ab'[0m
+[0m[1;31m#     GITHUB_REF_NAME = 'main'[0m
+[0m[1;31m#     GITHUB_JOB = 'build'[0m
+[0m[1;31m#     LD_LIBRARY_PATH = '/opt/hostedtoolcache/Python/3.11.18/x64/lib'[0m
+[0m[1;31m#     XDG_RUNTIME_DIR = '/run/user/1001'[0m
+[0m[1;31m#     AZURE_EXTENSION_DIR = '/opt/az/azcliextensions'[0m
+[0m[1;31m#     GOROOT_1_26_X64 = '/opt/hostedtoolcache/go/1.26.12/x64'[0m
+[0m[1;31m#     GITHUB_REPOSITORY = 'Vibe-coder-12/kosher-news'[0m
+[0m[1;31m#     Python2_ROOT_DIR = '/opt/hostedtoolcache/Python/3.11.18/x64'[0m
+[0m[1;31m#     CHROME_BIN = '/usr/bin/google-chrome'[0m
+[0m[1;31m#     ANDROID_NDK_ROOT = '/usr/local/lib/android/sdk/ndk/27.3.13750724'[0m
+[0m[1;31m#     GITHUB_RETENTION_DAYS = '90'[0m
+[0m[1;31m#     JOURNAL_STREAM = '8:8538'[0m
+[0m[1;31m#     RUNNER_WORKSPACE = '/home/runner/work/kosher-news'[0m
+[0m[1;31m#     LEIN_HOME = '/usr/local/lib/lein'[0m
+[0m[1;31m#     LEIN_JAR = '/usr/local/lib/lein/self-installs/leiningen-2.13.1-standalone.jar'[0m
+[0m[1;31m#     GITHUB_ACTION_REPOSITORY = ''[0m
+[0m[1;31m#     HCA_CLOUD_PROVIDER = 'azure'[0m
+[0m[1;31m#     PATH = '/home/runner/.buildozer/android/platform/apache-ant-1.9.4/bin:/opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64/bin:/opt/hostedtoolcache/Python/3.11.18/x64/bin:/opt/hostedtoolcache/Python/3.11.18/x64:/snap/bin:/home/runner/.local/bin:/opt/pipx_bin:/home/runner/.cargo/bin:/home/runner/.config/composer/vendor/bin:/usr/local/.ghcup/bin:/home/runner/.dotnet/tools:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'[0m
+[0m[1;31m#     GITHUB_BASE_REF = ''[0m
+[0m[1;31m#     GHCUP_INSTALL_BASE_PREFIX = '/usr/local'[0m
+[0m[1;31m#     CI = 'true'[0m
+[0m[1;31m#     SWIFT_PATH = '/usr/share/swift/usr/bin'[0m
+[0m[1;31m#     ImageOS = 'ubuntu22'[0m
+[0m[1;31m#     GITHUB_REPOSITORY_OWNER = 'Vibe-coder-12'[0m
+[0m[1;31m#     GITHUB_HEAD_REF = ''[0m
+[0m[1;31m#     GITHUB_ACTION_REF = ''[0m
+[0m[1;31m#     ENABLE_RUNNER_TRACING = 'true'[0m
+[0m[1;31m#     GITHUB_WORKFLOW = 'Build APK'[0m
+[0m[1;31m#     DEBIAN_FRONTEND = 'noninteractive'[0m
+[0m[1;31m#     GITHUB_OUTPUT = '/home/runner/work/_temp/_runner_file_commands/set_output_d6423237-6847-4d83-b1c5-2ace8f8044c7'[0m
+[0m[1;31m#     AGENT_TOOLSDIRECTORY = '/opt/hostedtoolcache'[0m
+[0m[1;31m#     _ = '/opt/hostedtoolcache/Python/3.11.18/x64/bin/buildozer'[0m
+[0m[1;31m#     PACKAGES_PATH = '/home/runner/.buildozer/android/packages'[0m
+[0m[1;31m#     ANDROIDSDK = '/home/runner/.buildozer/android/platform/android-sdk'[0m
+[0m[1;31m#     ANDROIDNDK = '/home/runner/.buildozer/android/platform/android-ndk-r28c'[0m
+[0m[1;31m#     ANDROIDAPI = '34'[0m
+[0m[1;31m#     ANDROIDMINAPI = '24'[0m
+[0m[1;31m# [0m
+[0m[1;31m# Buildozer failed to execute the last command[0m
+[0m[1;31m# The error might be hidden in the log above this error[0m
+[0m[1;31m# Please read the full log, and search for it before[0m
+[0m[1;31m# raising an issue with buildozer itself.[0m
+[0m[1;31m# In case of a bug report, please add a full log with log_level = 2[0m
