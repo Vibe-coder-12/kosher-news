@@ -41,7 +41,7 @@ perfect.
 | `fonts/` | The Heebo font, for English and Hebrew |
 | `java/` | A small Android part that passes the phone's keys to the app |
 | `tests/` | The automatic checks: `python tests/test_app.py` |
-| `tools/` | Draws the icons, and checks how news sites lay out their pages |
+| `tools/` | Draws the icons, and checks whether a new news site would work in the app |
 | `preview_small_phone.py` | Shows the app on a computer at the size of a small phone |
 | `buildozer.spec`, `.github/workflows/` | How GitHub builds the two APKs |
 | `CLAUDE.md` | Detailed technical notes for working on the code |

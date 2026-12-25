@@ -31,7 +31,7 @@ The tests use a temporary data folder and fake downloads. They cover the filter 
 
 ## Sources and the filter
 
-- **Sources** must be frum sites that give the **whole article** (in the feed's `content:encoded`, marker None, or on the page). Check a new site with the "Probe layouts" workflow: `gh api -X POST .../actions/workflows/probe.yml/dispatches -f ref=<branch> -f inputs[script]=probe_sites.py`, result on the `probe-results` branch. It shows the feed, the deepest element holding the article (the marker), and the first words of the first and last paragraphs. A site that refuses the app's downloads (403) is left out, not worked around.
+- **Sources** must be frum sites that give the **whole article** (in the feed's `content:encoded`, marker None, or on the page). Check a new site with the "Probe layouts" workflow: `gh api -X POST .../actions/workflows/probe.yml/dispatches -f ref=<branch>` (it runs `tools/probe_sites.py`; put the site in its `SITES` first), result on the `probe-results` branch. It shows the feed, the deepest element holding the article (the marker), and the first words of the first and last paragraphs. A site that refuses the app's downloads (403) is left out, not worked around.
 - Sites now: Yeshiva World News, Matzav, VIN News (Jewish, English); Kikar HaShabbat, HaMechadesh (hm-news.co.il) (Israel, Hebrew). Left out: Hamodia (no feed), Anash.org and Behadrei Haredim (403), Lakewood Scoop and Jewish Press (no clear article element), Hidabroot (mixed sections).
 - Each site has a kind (`SOURCE_CATEGORY`: jewish, israel, world; `ISRAELI_SOURCES` lists the Hebrew ones, `EXTRA_SOURCES` are world).
 - **Hebrew filter**: `BLOCKED_HEBREW` covers the same subjects. Up to three of the letters ובכלמשה may come before an entry; a plain entry is an exact word (each form listed), `*` = starts with. Vowel points are ignored. Avoid entries that are common other words (מין, שד, נזיר, שוויוני alone).
@@ -61,7 +61,7 @@ The second version, with BBC, Fox, NBC and CBS added. `EXTRA_SOURCES` in `news_c
 
 ## American sites (Kosher World News only)
 
-`tools/probe_layout.py` (run on GitHub with the "Probe layouts" workflow; result on the `probe-results` branch, layout only, no text) found which sites allow the app's downloads and where their articles sit: Fox (`<article`), NBC (`article-body`), CBS (`<article`), ABC (`FITT_Article_main__body`), NPR (`storytext`). Sky refuses page downloads (403): don't work around that refusal (e.g. by pretending to be a browser). CNN, NY Post and Washington Examiner were left out (live pages, or no clear article element). ABC and NPR are no longer included. A marker may be a tuple, tried in turn.
+An earlier check found which sites allow the app's downloads and where their articles sit: Fox (`<article`), NBC (`article-body`), CBS (`<article`), ABC (`FITT_Article_main__body`), NPR (`storytext`). Sky refuses page downloads (403): don't work around that refusal (e.g. by pretending to be a browser). CNN, NY Post and Washington Examiner were left out (live pages, or no clear article element). ABC and NPR are no longer included. A marker may be a tuple, tried in turn.
 
 ## Building the APK
 

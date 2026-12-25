@@ -1,12 +1,8 @@
-# Checks how news sites lay out their pages (no article text is kept).
+# Checks whether the news sites listed in tools/probe_sites.py would work in the app.
 # The result goes to the probe-results branch.
 name: Probe layouts
 on:
   workflow_dispatch:
-    inputs:
-      script:
-        description: Which probe in tools/ to run
-        default: probe_layout.py
 permissions:
   contents: write
 jobs:
@@ -15,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install requests certifi
-      - run: python3 tools/${{ inputs.script || 'probe_layout.py' }} > probe.json 2> probe-errors.txt || true
+      - run: python3 tools/probe_sites.py > probe.json 2> probe-errors.txt || true
       - run: |
           git config user.name "build bot"; git config user.email "build-bot@users.noreply.github.com"
           git checkout --orphan probe-results; git rm -rf --cached . > /dev/null

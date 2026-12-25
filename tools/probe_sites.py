@@ -6,8 +6,7 @@ article with news_core.extract_article (paragraph count, length, and only the fi
 words of a few paragraphs, to check that the right part of the page was found).
 Also times the downloads. Usage: python tools/probe_sites.py > probe.json
 """
-import collections, json, os, re, sys, time, urllib.request
-import xml.etree.ElementTree as ET
+import collections, json, os, re, sys, time
 from html.parser import HTMLParser
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -33,7 +32,6 @@ SITES = {
     "Kol Hai": ["https://www.kolhai.co.il/feed/"],
     "Hamodia Hebrew": ["https://www.hamodia.co.il/rss", "https://hamodia.co.il/rss"],
 }
-AGENT = "Mozilla/5.0 (Linux; Android) KosherNews/1.0"
 
 
 def get(url):
