@@ -95,10 +95,15 @@ jobs:
         run: |
           # A python-for-android helper folder restored from an earlier build breaks pip
           # when it is made again ("cannot import name capture_logging"), so start it fresh
-          rm -rf .buildozer/android/platform/build-arm64-v8a/build/venv
+          rm -rf .buildozer/android/platform/build-*/build/venv
+          rm -rf .buildozer/android/platform/build-arm64-v8a   # from when the APK was 64-bit only
           mode=debug; [ -z "$P4A_RELEASE_KEYSTORE" ] || mode=release
           yes | buildozer -v android $mode > build.log 2>&1 || { tail -n 150 build.log; exit 1; }
           tail -n 20 build.log
+          # Both kinds of phone must be in it
+          for abi in arm64-v8a armeabi-v7a; do
+            unzip -l bin/*.apk "lib/$abi/libpybundle.so" || { echo "::error::No $abi in the APK"; exit 1; }
+          done
 
       - name: Keep the downloads for next time
         if: always()

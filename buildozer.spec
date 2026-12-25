@@ -79,9 +79,9 @@ android.activity_class_name = org.koshernews.NewsActivity
 # directory containing the files)
 android.add_src = java
 
-# (list) The Android archs to build for, choices: armeabi-v7a, arm64-v8a, x86, x86_64
-# In past, was `android.arch` as we weren't supporting builds for multiple archs at the same time.
-android.archs = arm64-v8a
+# (list) The processors the APK works on: 64-bit phones, and older or simpler 32-bit ones (such as
+# flip phones), which refuse a 64-bit-only APK with INSTALL_FAILED_NO_MATCHING_ABIS
+android.archs = arm64-v8a, armeabi-v7a
 
 # (bool) enables Android auto backup feature (Android API >=23)
 android.allow_backup = True

@@ -517,8 +517,8 @@ pump(0.2)
 check(S, "couldn't reach Matzav" in app.status.text, f"one site down: {app.status.text!r}")
 down = set()
 
-# Sizes: everything fits, from a small keypad phone (320 x 403) to a big phone
-for w, h in [(320, 403), (360, 640), (412, 870)]:
+# Sizes: everything fits, from a flip phone (240 x 320) to a big phone
+for w, h in [(240, 320), (320, 403), (360, 640), (412, 870)]:
     Window.size = (w, h)
     pump(0.3)
     app.show_list()
@@ -530,6 +530,8 @@ for w, h in [(320, 403), (360, 640), (412, 870)]:
           f"{w}x{h}: tabs fit")
     check(S, app.sites_button.right <= app.refresh_button.x + 1 and app.title_label.texture_size[0] <= app.title_label.width + 1,
           f"{w}x{h}: top bar fits")
+    check(S, main.measure_function("Heebo", app.title_label.font_size, bold=True)(app.title_label.text) <= app.title_label.width,
+          f"{w}x{h}: the name is on one line")
     check(S, app.refresh_button.right <= Window.width + 1, f"{w}x{h}: ↻ fits")
     card = [c for c in app.list_box.children if isinstance(c, main.StoryCard)][0]
     check(S, card.height >= card.headline.texture_size[1] + card.meta.texture_size[1],

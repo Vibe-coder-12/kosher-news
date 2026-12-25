@@ -14,6 +14,8 @@ they show, and both can be on one phone together.
 | <img src="icon.png" width="56" alt="Blue newspaper icon with an alef"> | **Kosher Jewish News** | Jewish sites only: Yeshiva World News, Matzav, VIN News, Kikar HaShabbat, HaMechadesh | [KosherJewishNews.apk](https://github.com/Vibe-coder-12/kosher-news/releases/download/apk-latest/KosherJewishNews.apk) |
 | <img src="icon_world.png" width="56" alt="Orange newspaper icon with a globe"> | **Kosher World News** | The same Jewish sites, and general news: BBC, Fox, NBC, CBS | [KosherWorldNews.apk](https://github.com/Vibe-coder-12/kosher-news/releases/download/world-apk-latest/KosherWorldNews.apk) |
 
+They need Android 7 or newer, and are made for both 64-bit and 32-bit phones.
+
 To install, open the download link on the phone and open the file. Android may ask to allow
 installing from the browser. A newer version installs over the old one.
 

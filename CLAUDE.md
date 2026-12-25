@@ -27,7 +27,7 @@ python preview_small_phone.py      # the same at the size of a small 3.5-inch ph
 python tests/test_app.py           # ~900 checks, a few seconds; run after every change
 ```
 
-The tests use a temporary data folder and fake downloads. They cover the filter (every listed word blocks itself; words that only look alike pass), reading feeds, partial and total download failures, the saved copy, the settings, and the screens at 320×403 up to 412×870.
+The tests use a temporary data folder and fake downloads. They cover the filter (every listed word blocks itself; words that only look alike pass), reading feeds, partial and total download failures, the saved copy, the settings, and the screens at 240×320 up to 412×870.
 
 ## Sources and the filter
 
@@ -65,4 +65,4 @@ An earlier check found which sites allow the app's downloads and where their art
 
 ## Building the APK
 
-Every push to `main` on GitHub runs `.github/workflows/build-apk.yml` (Buildozer on ubuntu-22.04). A branch can be built without merging: `gh api -X POST .../actions/workflows/build-apk.yml/dispatches -f ref=<branch>`. Each run builds two APKs; from `main` they go on the releases `apk-latest` (KosherJewishNews.apk) and `world-apk-latest` (KosherWorldNews.apk). The APK is signed with the repository secret `SIGNING_KEY` ("password:base64 of the .jks"; never in git), so each one installs over the last. Without it, a debug APK is built and not released. A failed build's log is pushed to the `build-log-jewish` or `build-log-world` branch.
+Every push to `main` on GitHub runs `.github/workflows/build-apk.yml` (Buildozer on ubuntu-22.04). A branch can be built without merging: `gh api -X POST .../actions/workflows/build-apk.yml/dispatches -f ref=<branch>`. Each APK works on 64-bit and 32-bit phones (`android.archs`). Each run builds two APKs; from `main` they go on the releases `apk-latest` (KosherJewishNews.apk) and `world-apk-latest` (KosherWorldNews.apk). The APK is signed with the repository secret `SIGNING_KEY` ("password:base64 of the .jks"; never in git), so each one installs over the last. Without it, a debug APK is built and not released. A failed build's log is pushed to the `build-log-jewish` or `build-log-world` branch.

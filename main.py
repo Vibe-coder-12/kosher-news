@@ -360,6 +360,13 @@ class KosherNewsApp(App):
         self.bind(bar_h=bar.setter("height"))
         return bar
 
+    def fit_title(self, *_):
+        """The app's name on one line: smaller letters on a very narrow phone (240 dp)."""
+        label = self.title_label
+        label.text_size = label.size
+        needed = measure_function("Heebo", self.fs_title, bold=True)(label.text) + dp(2)
+        label.font_size = self.fs_title * min(1, max(label.width, 1) / needed)
+
     def make_back_button(self, action):
         back = PillButton(text="‹  Back", font_name=SYMBOLS, font_size=self.fs_small,
                           size_hint_x=None, width=dp(80))
@@ -377,8 +384,8 @@ class KosherNewsApp(App):
         self.title_label = Label(text=self.title, font_name="Heebo", bold=True,
                                  font_size=self.fs_title, color=THEME["text"],
                                  halign="left", valign="middle")
-        self.title_label.bind(size=lambda w, s: setattr(w, "text_size", s))
-        self.bind(fs_title=self.title_label.setter("font_size"))
+        self.title_label.bind(size=self.fit_title)
+        self.bind(fs_title=self.fit_title)
         self.sites_button = PillButton(text="Sites", font_size=self.fs_small, size_hint_x=None, width=dp(60))
         self.sites_button.bind(on_release=lambda *_: self.open_sites())
         self.bind(fs_small=self.sites_button.setter("font_size"))
