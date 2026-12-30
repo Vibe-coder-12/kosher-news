@@ -1,6 +1,9 @@
 package org.koshernews;
 
+import android.content.res.Configuration;
+import android.os.Bundle;
 import android.view.KeyEvent;
+import android.view.View;
 
 import org.kivy.android.PythonActivity;
 import org.libsdl.app.SDLActivity;
@@ -14,6 +17,17 @@ import org.libsdl.app.SDLActivity;
  * nothing. Catching them here, before SDL, makes them work on every phone (main.py, on_key_down).
  */
 public class NewsActivity extends PythonActivity {
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        // On keypad phones the system navigation bar wastes space: the physical keys do the same thing
+        if (getResources().getConfiguration().keyboard == Configuration.KEYBOARD_12KEY) {
+            getWindow().getDecorView().setSystemUiVisibility(
+                getWindow().getDecorView().getSystemUiVisibility()
+                | View.SYSTEM_UI_FLAG_HIDE_NAVIGATION | View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY);
+        }
+    }
+
     /** The key the app gets for this one, or 0 to leave it to SDL. */
     private static int keyForApp(int key) {
         switch (key) {
